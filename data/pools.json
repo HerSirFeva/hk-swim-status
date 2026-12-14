@@ -1,0 +1,6005 @@
+{
+  "updated_at": "2026-12-14T13:41:15.778327+08:00",
+  "updated_at_display": "2026-12-14 13:41 HKT",
+  "source": "https://www.lcsd.gov.hk/tc/beach/swim-intro/swimlocation.html",
+  "districts": [
+    {
+      "id": "loc15",
+      "name": "北區",
+      "region": "新界",
+      "focus": true
+    },
+    {
+      "id": "loc16",
+      "name": "大埔",
+      "region": "新界",
+      "focus": true
+    },
+    {
+      "id": "loc10",
+      "name": "沙田",
+      "region": "新界",
+      "focus": true
+    },
+    {
+      "id": "loc13",
+      "name": "葵青",
+      "region": "新界",
+      "focus": false
+    },
+    {
+      "id": "loc11",
+      "name": "西貢",
+      "region": "新界",
+      "focus": false
+    },
+    {
+      "id": "loc17",
+      "name": "荃灣",
+      "region": "新界",
+      "focus": false
+    },
+    {
+      "id": "loc12",
+      "name": "屯門",
+      "region": "新界",
+      "focus": false
+    },
+    {
+      "id": "loc14",
+      "name": "元朗",
+      "region": "新界",
+      "focus": false
+    },
+    {
+      "id": "loc18",
+      "name": "離島",
+      "region": "新界",
+      "focus": false
+    },
+    {
+      "id": "loc6",
+      "name": "深水埗",
+      "region": "九龍",
+      "focus": true
+    },
+    {
+      "id": "loc5",
+      "name": "油尖旺",
+      "region": "九龍",
+      "focus": true
+    },
+    {
+      "id": "loc7",
+      "name": "九龍城",
+      "region": "九龍",
+      "focus": false
+    },
+    {
+      "id": "loc9",
+      "name": "觀塘",
+      "region": "九龍",
+      "focus": false
+    },
+    {
+      "id": "loc8",
+      "name": "黃大仙",
+      "region": "九龍",
+      "focus": false
+    },
+    {
+      "id": "loc3",
+      "name": "中西區",
+      "region": "香港島",
+      "focus": false
+    },
+    {
+      "id": "loc1",
+      "name": "東區",
+      "region": "香港島",
+      "focus": false
+    },
+    {
+      "id": "loc4",
+      "name": "南區",
+      "region": "香港島",
+      "focus": false
+    },
+    {
+      "id": "loc2",
+      "name": "灣仔區",
+      "region": "香港島",
+      "focus": false
+    }
+  ],
+  "pool_count": 46,
+  "errors": [],
+  "pools": [
+    {
+      "id": "loc15_1",
+      "name": "粉嶺游泳池",
+      "name_en": "Fanling Swimming Pool",
+      "district_id": "loc15",
+      "district_name": "北區",
+      "region": "新界",
+      "is_focus_district": true,
+      "address": "粉嶺新運路73號",
+      "phone": "2675 6951",
+      "facilities": [
+        "*^主池 (長50米 x 闊25米，水深：1.4米-1.9米)",
+        "*副池 (長50米 x 闊21米，水深：1.1米-1.4米)",
+        "訓練池 (長25米 x 闊11米，水深：0.9米-1.2米)",
+        "戲水池 (不規則形狀，水深：0.24米-0.42米)",
+        "觀眾看台(850個座位)、家庭更衣室",
+        "無障礙設施:方便通往池面的無阻通道、升降台(主池及副池)、淋浴格、暢通易達洗手間、觸覺引路帶、視像火警警報、觸覺點字觸覺平面圖及1個暢通易達停車位"
+      ],
+      "has_heated": true,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放主池 (其他泳池維修：1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至9時30分\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放主池\n(其他泳池維修：1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放主池 (其他泳池維修：1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放主池\n(其他泳池維修：1.4.2027 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-16",
+              "end": "2027-06-05"
+            }
+          ],
+          "note": "除主池外，其他泳池開放 (主池維修：16.4.2027 - 5.6.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n除主池外，其他泳池開放\n(主池維修：16.4.2027 - 5.6.2027)"
+        }
+      ],
+      "annual_maintenance": "主池：4月16日至6月5日\n副池、訓練池、戲水池：11月1日至翌年4月15日",
+      "cleansing": {
+        "day": 2,
+        "day_text": "逢星期二",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期二\n(星期三 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Fanling%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=29",
+      "lat": 22.49490626,
+      "lng": 114.1360931
+    },
+    {
+      "id": "loc15_2",
+      "name": "上水游泳池",
+      "name_en": "Sheung Shui Swimming Pool",
+      "district_id": "loc15",
+      "district_name": "北區",
+      "region": "新界",
+      "is_focus_district": true,
+      "address": "上水天平路38號",
+      "phone": "2679 4844",
+      "facilities": [
+        "嬉水池 (不規則形狀，水深：0.1米-1.6米)",
+        "按摩池 (圓形，水深：0.4米-0.45米)",
+        "家庭更衣室",
+        "無障礙設施：方便通往池面的無阻通道、升降台(嬉水池)、淋浴格、暢通易達洗手間、觸覺引路帶、視像火警警報、觸覺點字觸覺平面圖及1個暢通易達停車位"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": false,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 4,
+        "day_text": "逢星期四",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期四\n(星期三 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Sheung%20Shui%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=30",
+      "lat": 22.50619027,
+      "lng": 114.13134014
+    },
+    {
+      "id": "loc16_1",
+      "name": "大埔游泳池",
+      "name_en": "Tai Po Swimming Pool",
+      "district_id": "loc16",
+      "district_name": "大埔",
+      "region": "新界",
+      "is_focus_district": true,
+      "address": "大埔汀太路11號",
+      "phone": "2661 2244, 2665 5058",
+      "facilities": [
+        "主池 (長50米 x 闊25米，水深：1.4米-1.93米)",
+        "習泳池 1 (長20米 x 闊12米，水深：0.7米-0.95米)",
+        "習泳池 2 (長20米 x 闊12米，水深：0.85米-1.1米)",
+        "跳水池 (長12米 x 闊11米，水深：4.5米)",
+        "兒童池 (不規則形狀，水深：0.15米-0.3米)",
+        "嬉水池 1 (不規則形狀，水深：0米-1.35米)",
+        "嬉水池 2 (不規則形狀，水深：1米)",
+        "觀眾看台(800個座位)、電子計分板、家庭更衣室",
+        "無障礙設施：無障礙場地入口、暢通易達洗手間、暢通易達服務櫃台、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "及下午6時至7時）",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 1,
+        "day_text": "逢星期一",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期一\n(星期三 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Tai%20Po%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=31",
+      "lat": 22.45559058,
+      "lng": 114.16325435
+    },
+    {
+      "id": "loc16_2",
+      "name": "東昌街游泳池",
+      "name_en": "Tung Cheong Street Swimming Pool",
+      "district_id": "loc16",
+      "district_name": "大埔",
+      "region": "新界",
+      "is_focus_district": true,
+      "address": "大埔東昌街康體大樓1樓",
+      "phone": "2691 2428, 2691 2433",
+      "facilities": [
+        "室內設施：",
+        "^訓練池 (長25米 x 闊25米，水深：1.2米-1.4米)",
+        "^習泳池 (長25米 x 闊10米，水深：0.7米-0.9米)",
+        "^按摩池 (水深：0.85米)",
+        "家庭更衣室",
+        "無障礙設施：方便通往池面的無阻通道、暢通易達升降台、斜道(習泳池)、暢通易達洗手間、暢通易達服務櫃台、視像火警警報、觸覺引路帶、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": false,
+      "heated_summary": [
+        "訓練池",
+        "習泳池",
+        "按摩池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至9時30分\n（暫停開放時間：中午12時至下午1時及下午6時至晚上7時）"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "9月11日至10月31日",
+      "cleansing": {
+        "day": 4,
+        "day_text": "逢星期四",
+        "alt_day": 5,
+        "alt_day_text": "星期五",
+        "raw": "逢星期四\n(星期五 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Tung%20Cheong%20Street%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?dist=loc16",
+      "lat": 22.44978638,
+      "lng": 114.1701758
+    },
+    {
+      "id": "loc10_1",
+      "name": "沙田賽馬會游泳池",
+      "name_en": "Sha Tin Jockey Club Swimming Pool",
+      "district_id": "loc10",
+      "district_name": "沙田",
+      "region": "新界",
+      "is_focus_district": true,
+      "address": "沙田源禾路10號",
+      "phone": "2693 6613",
+      "facilities": [
+        "*^主池 (長50米 x 闊25米，水深：1.4米-1.9米)",
+        "副池 (長50米 x 闊21米，水深：1.1米-1.3米)",
+        "訓練池 (長25米 x 闊11米，水深：0.92米-1.25米)",
+        "習泳池 1 (長20米 x 闊12米，水深：0.85米-1.1米)",
+        "習泳池 2 (長20米 x 闊12米，水深：0.7米-0.9米)",
+        "跳水池 (長11米 x 闊11米，水深：4.4米)",
+        "兒童池 (不規則形狀，水深：0.5米)",
+        "幼童池(不規則形狀，水深：0.3米-0.4米) 於六月至八月免費開放",
+        "觀眾看台(700個座位)、電子計分板、家庭更衣室",
+        "無障礙設施：無障礙場地入口、暢通易達洗手間、暢通易達服務櫃台、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖、暢通易達停車位(1個專用車位)、泳池升降台(主池)、淋浴格",
+        "公眾授泳區：副池及習泳池2"
+      ],
+      "has_heated": true,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放主池 (其他泳池維修： 1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至9時30分\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放主池\n(其他泳池維修：\n1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放主池 (其他泳池維修： 1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）\n只開放主池\n(其他泳池維修：\n1.4.2027 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-16",
+              "end": "2027-06-05"
+            }
+          ],
+          "note": "除主池及跳水池外，其他泳池開放 (主池及跳水池維修：16.4.2027 - 5.6.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）\n除主池及跳水池外，其他泳池開放\n(主池及跳水池維修：16.4.2027 - 5.6.2027)"
+        }
+      ],
+      "annual_maintenance": "主池：4月16日至6月5日副池、兒童池、幼童池、訓練池、習泳池：11月1日至翌年4月15日跳水池 : 11月1日至翌年6月5日",
+      "cleansing": {
+        "day": 5,
+        "day_text": "逢星期五",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期五\n(星期三 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Sha%20Tin%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=32",
+      "lat": 22.38410766,
+      "lng": 114.19389874
+    },
+    {
+      "id": "loc10_2",
+      "name": "顯田游泳池",
+      "name_en": "Hin Tin Swimming Pool",
+      "district_id": "loc10",
+      "district_name": "沙田",
+      "region": "新界",
+      "is_focus_district": true,
+      "address": "沙田大圍車公廟路68號",
+      "phone": "2607 3423",
+      "facilities": [
+        "室內設施：",
+        "*^主池 (長50米 x 闊25米，水深：1.4米-2米)",
+        "^按摩池 (圓形，水深：0.85米)",
+        "家庭更衣室",
+        "戶外設施：",
+        "訓練池 (長25米 x 闊11米，水深：0.8米-1.2米)",
+        "嬉水池 (淺水區) (不規則形狀，水深：0.3米-0.86米)",
+        "嬉水池 (深水區) (不規則形狀，水深：0.83米-1.5米)",
+        "兒童滑水梯 (不規則形狀，水深：0.83米-0.9米)",
+        "大型滑水梯 (不規則形狀，水深：0.85米-0.9米)",
+        "幼童區 (不規則形狀，水深：0.35米-0.5米)",
+        "無障礙設施：無障礙場地入口、暢通易達洗手間及淋浴格、暢通易達服務櫃台、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖、泳池升降台"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池",
+        "按摩池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修： 1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：\n上午6時30分\n至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至9時30分\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）\n只開放室內泳池\n(戶外泳池維修：\n1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修： 1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）\n只開放室內泳池\n(戶外泳池維修：\n1.4.2027 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "室內泳池(主池、按摩池)：9月11日至10月31日戶外泳池(訓練池、嬉水池)：11月1日至翌年4月15日",
+      "cleansing": {
+        "day": 4,
+        "day_text": "逢星期四",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期四\n(星期三 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Hin%20Tin%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=33",
+      "lat": 22.36726478,
+      "lng": 114.17326835
+    },
+    {
+      "id": "loc10_3",
+      "name": "馬鞍山游泳池",
+      "name_en": "Ma On Shan Swimming Pool",
+      "district_id": "loc10",
+      "district_name": "沙田",
+      "region": "新界",
+      "is_focus_district": true,
+      "address": "馬鞍山鞍駿街33號",
+      "phone": "2641 0776",
+      "facilities": [
+        "*主池 (長50米 x 闊25米，水深：2米)",
+        "訓練池 (長25米 x 闊11米，水深：0.9米-1.2米)",
+        "習泳池 1(長20米 x 闊12米，水深：0.9米-1.1米)",
+        "習泳池 2(長20米 x 闊12米，水深︰0.9米-1.1米)",
+        "幼童池 (不規則形狀，水深︰0.3米)",
+        "大型滑水梯 (不規則形狀，水深︰1.1米)",
+        "圓形梯級池 (不規則形狀，水深︰1.1米)",
+        "觀眾看台(1200個座位)、電子計分板、家庭更衣室",
+        "無障礙設施：無障礙場地入口、暢通易達洗手間、暢通易達服務櫃台、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖、斜道(習泳池)、暢通易達停車位(1個專用車位)、泳池升降台、淋浴格"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 2,
+        "day_text": "逢星期二",
+        "alt_day": 1,
+        "alt_day_text": "星期一",
+        "raw": "逢星期二\n(星期一 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Ma%20On%20Shan%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=34",
+      "lat": 22.42720069,
+      "lng": 114.22964948
+    },
+    {
+      "id": "loc13_1",
+      "name": "葵盛游泳池",
+      "name_en": "Kwai Shing Swimming Pool",
+      "district_id": "loc13",
+      "district_name": "葵青",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "葵涌葵盛圍306號",
+      "phone": "2426 2081",
+      "facilities": [
+        "主池(長50米x闊21米，水深:1.37米 -1.93米)",
+        "副池(長50米x闊21米，水深:1.07米 -1.37米)",
+        "習泳池1(長18米x闊12米，水深:0.84米 -1.07米)",
+        "習泳池2(長18米x闊12米，水深:0.84米 -1.07米)",
+        "習泳池3(長18米x闊12米，水深:0.69米-0.91米)",
+        "跳水池(長10.7米x闊10.7米，水深:3.5米)",
+        "兒童池(不規則形狀，水深:0.15米-0.47米)",
+        "幼童池1(不規則形狀，水深0.43- 0.5米)於六月至八月免費開放",
+        "幼童池2(不規則形狀，水深0.46- 0.5米)於六月至八月免費開放",
+        "觀眾看台(700個座位)、男、女更衣室及洗手間、家庭更衣室",
+        "無障礙設施： 暢通易達洗手間、觸覺引路帶、觸覺點字平面圖"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時)"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 5,
+        "day_text": "逢星期五",
+        "alt_day": 2,
+        "alt_day_text": "星期二",
+        "raw": "逢星期五\n(星期二 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Kwai%20Shing%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=26",
+      "lat": 22.35930271,
+      "lng": 114.12313752
+    },
+    {
+      "id": "loc13_2",
+      "name": "北葵涌賽馬會游泳池",
+      "name_en": "North Kwai Chung Jockey Club Swimming Pool",
+      "district_id": "loc13",
+      "district_name": "葵青",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "葵涌和宜合道290號",
+      "phone": "2422 1779",
+      "facilities": [
+        "主池 (長50米 x 闊25米，水深：1.4米-1.9米)",
+        "習泳池 1 (長25米 x 闊11米，水深：0.9米-1.2米)",
+        "習泳池 2 (長12米 x 闊9米，水深：0.9米-1.2米)",
+        "跳水池 (長11.75米 x 闊11.3米，水深：4.4米-4.6米)",
+        "幼童池 (不規則形狀，水深：0.32米) 於六月至八月免費開放",
+        "男、女更衣室及洗手間、家庭更衣室",
+        "無障礙設施：暢通易達洗手間、觸覺引路帶、觸覺點字平面圖"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 3,
+        "day_text": "逢星期三",
+        "alt_day": 2,
+        "alt_day_text": "星期二",
+        "raw": "逢星期三\n(星期二 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/North%20Kwai%20Chung%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=27",
+      "lat": 22.37265109,
+      "lng": 114.13678224
+    },
+    {
+      "id": "loc13_3",
+      "name": "青衣游泳池",
+      "name_en": "Tsing Yi Swimming Pool",
+      "district_id": "loc13",
+      "district_name": "葵青",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "青衣青敬路51號",
+      "phone": "2435 6407",
+      "facilities": [
+        "主池 (長50米 x 闊25米，水深：1.4米-1.93米）",
+        "習泳池 (長20米 x 闊12米，水深：0.9米-1.1米）",
+        "嬉水池1（不規則形狀，水深：0.3米）",
+        "嬉水池2（不規則形狀，水深：0.9米）",
+        "大型滑水梯（不規則形狀，水深：1.1米）",
+        "戲水池（圓型，水深：0.1米-0.3米）",
+        "觀眾看台(974個座位)、電子計分板、男、女更衣室及洗手間、家庭更衣室",
+        "無障礙設施：暢通易達洗手間、觸覺引路帶、觸覺點字平面圖"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 4,
+        "day_text": "逢星期四",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期四\n(星期三 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Tsing%20Yi%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=28",
+      "lat": 22.35755407,
+      "lng": 114.1079617
+    },
+    {
+      "id": "loc13_4",
+      "name": "青衣西南游泳池",
+      "name_en": "Tsing Yi Southwest Swimming Pool",
+      "district_id": "loc13",
+      "district_name": "葵青",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "青衣涌美路70號",
+      "phone": "2715 4202",
+      "facilities": [
+        "*^室內訓練池 (長25米 x 闊15米，水深：0.9米-1.2米)",
+        "男、女更衣室及洗手間、家庭更衣室",
+        "無障礙設施：暢通易達洗手間、觸覺引路帶、觸覺點字平面圖、火警視像警報系統"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": false,
+      "heated_summary": [
+        "室內訓練池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至9時30分\n（暫停開放時間：\n中午12時至下午1時及下午6時至7時）"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：\n中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "9月11日至10月31日",
+      "cleansing": {
+        "day": 2,
+        "day_text": "逢星期二",
+        "alt_day": 1,
+        "alt_day_text": "星期一",
+        "raw": "逢星期二\n(星期一 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/TYSWSP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=44",
+      "lat": 22.35155878,
+      "lng": 114.10206789
+    },
+    {
+      "id": "loc11_1",
+      "name": "將軍澳游泳池",
+      "name_en": "Tseung Kwan O Swimming Pool",
+      "district_id": "loc11",
+      "district_name": "西貢",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "將軍澳運隆路9號",
+      "phone": "2706 7646, 2706 6767",
+      "facilities": [
+        "*^主池 (長50米 x 闊25米，水深：2米-2.2米)",
+        "*訓練池 (長25米 x 闊12米，水深：0.9米-1.2米)",
+        "習泳池 1 (長20米 x 闊12米，水深：0.85米-1.1米)",
+        "習泳池 2 (長20米 x 闊12米，水深：0.85米-1.1米)",
+        "跳水池 (長12米 x 闊11米，水深：4.4米-4.5米)",
+        "戲水池 (不規則形狀，水深：0.1米-0.3米)",
+        "嬉水池1 (不規則形狀，水深：0米-0.95米)",
+        "嬉水池2 (滑水梯) (不規則形狀，水深：0.9米-1.1米)",
+        "日光浴場",
+        "觀眾看台(1136個座位)、電子計分板、家庭更衣室、育嬰室",
+        "無障礙設施：暢通易達洗手間及淋浴間、暢通易達升降台(主池及訓練池)、斜道(習泳池)、觸覺引路帶、視像火警警報系統、觸覺點字及觸覺平面圖，以及暢通易達停車位(1個專用停車位)"
+      ],
+      "has_heated": true,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放主池 (其他泳池維修：1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至9時30分\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放主池\n(其他泳池維修：1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放主池 (其他泳池維修：1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放主池\n(其他泳池維修：1.4.2027 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 3,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        },
+        {
+          "months": [
+            5
+          ],
+          "start_month": 5,
+          "end_month": 5,
+          "colspan": 3,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-05-04",
+              "end": "2027-06-23"
+            }
+          ],
+          "note": "除主池外，其他泳池開放 (主池維修：4.5.2027 - 23.6.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時分至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n除主池外，其他泳池開放\n(主池維修：4.5.2027 - 23.6.2027)"
+        }
+      ],
+      "annual_maintenance": "主池：5月4日至6月23日訓練池、習泳池、跳水池、戲水池、嬉水池： 11月1日至翌年4月15日",
+      "cleansing": {
+        "day": 1,
+        "day_text": "逢星期一",
+        "alt_day": 2,
+        "alt_day_text": "星期二",
+        "raw": "逢星期一\n(星期二 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Tseung%20Kwan%20O%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=35",
+      "lat": 22.31795552,
+      "lng": 114.26005267
+    },
+    {
+      "id": "loc11_2",
+      "name": "西貢游泳池",
+      "name_en": "Sai Kung Swimming pool",
+      "district_id": "loc11",
+      "district_name": "西貢",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "西貢惠民路12號",
+      "phone": "2792 7285",
+      "facilities": [
+        "主池 (長50米 x 闊15米，水深：1.4米-1.93米)",
+        "習泳池 (長20米 x 闊13.5米，水深：0.85米-1.1米)",
+        "嬉水池 (不規則形狀，水深：0.1米-1.1米)",
+        "觀眾看台(380個座位)、家庭更衣室、育嬰室",
+        "無障礙設施: 暢通易達洗手間及淋浴間、暢通易達升降台、斜道(習泳池及嬉水池)、觸覺引路帶、視像火警警報系統、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 3,
+        "day_text": "逢星期三",
+        "alt_day": 4,
+        "alt_day_text": "星期四",
+        "raw": "逢星期三\n(星期四 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Sai%20Kung%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=36",
+      "lat": 22.38346624,
+      "lng": 114.27545149
+    },
+    {
+      "id": "loc17_1",
+      "name": "荃景圍胡忠游泳池",
+      "name_en": "Tsuen King Circuit Wu Chung Swimming Pool",
+      "district_id": "loc17",
+      "district_name": "荃灣",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "荃灣荃景圍178號",
+      "phone": "2413 5523",
+      "facilities": [
+        "訓練池 (長25米 x 闊11.6米，水深：0.95米-1.25米)",
+        "兒童池 (不規則形狀，水深：0.47米)",
+        "嬉水池 (不規則形狀，水深：1米-1.2米)",
+        "家庭更衣室",
+        "無障礙設施：暢通易達洗手間、觸覺引路帶、觸覺點字平面圖、聆聽輔助系統、火警視像警報系統"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": false,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 2,
+        "day_text": "逢星期二",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期二\n(星期三 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/TKCWu%20Chung%20SP.JPG",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=24",
+      "lat": 22.37797589,
+      "lng": 114.10420456
+    },
+    {
+      "id": "loc17_2",
+      "name": "城門谷游泳池",
+      "name_en": "Shing Mun Valley Swimming Pool",
+      "district_id": "loc17",
+      "district_name": "荃灣",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "荃灣城門道21號",
+      "phone": "2416 0522, 2414 8985",
+      "facilities": [
+        "室內設施:",
+        "@^主池 (長23.5米 x 闊25米，水深：1.2米)",
+        "@^主池 (長25米 x 闊25米，水深：2米)",
+        "觀眾看台(1000個座位)、電子計分板、家庭更衣室",
+        "戶外設施:",
+        "訓練池 (長25米 x 闊7.8米，水深：0.9米-1.2米)",
+        "習泳池 (長20米 x 闊13.5米，水深：0.7米-0.95米)",
+        "嬉水池 1 (不規則形狀，水深：0.1米-0.5米)",
+        "嬉水池 2 (不規則形狀，水深：0.6米-1.2米)",
+        "嬉水池 3 (不規則形狀，水深：1.2米)",
+        "無障礙設施：暢通易達洗手間、觸覺引路帶、觸覺點字平面圖、聆聽輔助系統、火警視像警報系統"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "@主池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放室內主池 (戶外泳池維修：1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至9時30分\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放室內主池\n(戶外泳池維修：1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內主池 (戶外泳池維修：1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放室內主池\n(戶外泳池維修：1.4.2027 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        },
+        {
+          "months": [
+            5
+          ],
+          "start_month": 5,
+          "end_month": 5,
+          "colspan": 4,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-05-01",
+              "end": "2027-06-30"
+            }
+          ],
+          "note": "只開放戶外泳池 (室內主池維修: 1.5.2027 – 30.6.2027)",
+          "raw_text": "第一節：上午6時30分\n至中午12時\n第二節：下午1時\n至6時\n第三節：晚上7時至10時\n（暫停開放時間：\n中午12時至下午1時\n及下午6時\n至7時)\n只開放戶外泳池\n(室內主池維修: 1.5.2027 – 30.6.2027)"
+        }
+      ],
+      "annual_maintenance": "戶外訓練池、習泳池、嬉水池 : 11月1日至翌年4月15日室內主池 : 5月1日至6月30日",
+      "cleansing": {
+        "day": 1,
+        "day_text": "逢星期一",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期一\n(星期三 ※)"
+      },
+      "notices": [
+        {
+          "period": "2027/01/06 07:30 - 2027/01/06 16:00",
+          "start_iso": "2027-01-06T07:30",
+          "end_iso": "2027-01-06T16:00",
+          "facility": "所有室內設施 (包括主池1.2米、主池2米、觀眾看台)",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 荃灣官立小學水運會\n主辦機構 : 荃灣官立小學"
+        },
+        {
+          "period": "2027/01/09 07:30 - 2027/01/09 21:30",
+          "start_iso": "2027-01-09T07:30",
+          "end_iso": "2027-01-09T21:30",
+          "facility": "所有室內設施 (包括主池1.2米、主池2米、觀眾看台)",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 第二組短池游泳比賽(第二節)\n主辦機構 : 康樂及文化事務署及中國香港游泳總會聯合主辦"
+        },
+        {
+          "period": "2027/01/17 07:30 - 2027/01/17 21:30",
+          "start_iso": "2027-01-17T07:30",
+          "end_iso": "2027-01-17T21:30",
+          "facility": "所有室內設施 (包括主池1.2米、主池2米、觀眾看台)",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 短池先進游泳比賽 (第二部份)\n主辦機構 : 康樂及文化事務署及中國香港游泳總會聯合主辦"
+        },
+        {
+          "period": "2027/01/20 07:30 - 2027/01/20 16:00",
+          "start_iso": "2027-01-20T07:30",
+          "end_iso": "2027-01-20T16:00",
+          "facility": "所有室內設施 (包括主池1.2米、主池2米、觀眾看台)",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 香港浸會大學附屬學校王錦輝中小學(中學部)游泳比賽\n主辦機構 : 香港浸會大學附屬學校王錦輝中小學(中學部)"
+        },
+        {
+          "period": "2027/01/23 07:30 - 2027/01/23 21:30",
+          "start_iso": "2027-01-23T07:30",
+          "end_iso": "2027-01-23T21:30",
+          "facility": "所有室內設施 (包括主池1.2米、主池2米、觀眾看台)",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 第三組短池游泳比賽(第二節)\n主辦機構 : 康樂及文化事務署及中國香港游泳總會聯合主辦"
+        },
+        {
+          "period": "2027/01/24 07:30 - 2027/01/24 21:30",
+          "start_iso": "2027-01-24T07:30",
+          "end_iso": "2027-01-24T21:30",
+          "facility": "所有室內設施 (包括主池1.2米、主池2米、觀眾看台)",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 第三組短池游泳比賽(第二節)\n主辦機構 : 康樂及文化事務署及中國香港游泳總會聯合主辦"
+        }
+      ],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Shing%20Mun%20Valley%20SP.JPG",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=25",
+      "lat": 22.37317736,
+      "lng": 114.12351962
+    },
+    {
+      "id": "loc12_1",
+      "name": "屯門游泳池",
+      "name_en": "Tuen Mun Swimming Pool",
+      "district_id": "loc12",
+      "district_name": "屯門",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "新界屯門龍門路50號",
+      "phone": "2404 1918, 2458 8022",
+      "facilities": [
+        "室內設施:",
+        "^主池 (長50米 x 闊25米，水深：1.4米-1.9米)",
+        "^訓練池1 (長25米 x 闊15米，水深：1.2米-1.4米)",
+        "觀眾看台(1200個座位)、電子計分板、家庭更衣室、育嬰室",
+        "戶外設施:",
+        "訓練池2 (長25米 x 闊30米，水深：1.1米-1.4米)",
+        "習泳池 (長25米 x 闊12.5米，水深：0.7米-0.9米)",
+        "嬉水池 (不規則形狀，水深：0.1米-0.5米)",
+        "跳水池 (長11.75米 x 闊11米，水深：4.4米-4.6米)",
+        "無障礙設施: 升降台(室內主池、室內訓練池)、斜道(戶外訓練池)、暢通易達/通用更衣室及洗手間、暢通易達洗手間、暢通易達升降機、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池",
+        "訓練池1"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放室內主池及訓練池 (其他泳池維修: 1.11.2026 – 31.3.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至9時30分\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放室內主池及訓練池\n(其他泳池維修: 1.11.2026 – 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內主池及訓練池 (其他泳池維修: 1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放室內主池及訓練池\n(其他泳池維修:\n1.4.2027 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-16",
+              "end": "2027-06-05"
+            }
+          ],
+          "note": "只開放戶外泳池 (室內泳池維修：16.4.2027 - 5.6.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放戶外泳池\n(室內泳池維修：16.4.2027 - 5.6.2027)"
+        }
+      ],
+      "annual_maintenance": "戶外泳池(訓練池、習泳池、嬉水池及跳水池 )：2026年11月1日至翌年4月15日\n室內泳池(主池、訓練池)：2027年4月16日至2027年6月5日",
+      "cleansing": {
+        "day": 4,
+        "day_text": "逢星期四",
+        "alt_day": 5,
+        "alt_day_text": "星期五",
+        "raw": "逢星期四\n(星期五 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Tuen%20Mun%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=20",
+      "lat": 22.38428745,
+      "lng": 113.96965341
+    },
+    {
+      "id": "loc12_2",
+      "name": "賽馬會仁愛堂游泳池",
+      "name_en": "The Jockey Club Yan Oi Tong Swimming Pool",
+      "district_id": "loc12",
+      "district_name": "屯門",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "屯門青松觀路",
+      "phone": "2464 7149, 2464 6561",
+      "facilities": [
+        "嬉水池 1 (不規則形狀，水深：0.8米)",
+        "嬉水池 2 (不規則形狀，水深：0米-1.3米)",
+        "無障礙設施：暢通易達洗手間、觸覺引路帶、視像火警警報及觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": false,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 2,
+        "day_text": "逢星期二",
+        "alt_day": 1,
+        "alt_day_text": "星期一",
+        "raw": "逢星期二\n(星期一 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Yan%20Oi%20Tong%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=21",
+      "lat": 22.4021932,
+      "lng": 113.974035
+    },
+    {
+      "id": "loc12_3",
+      "name": "屯門西北游泳池",
+      "name_en": "Tuen Mun North West Swimming Pool",
+      "district_id": "loc12",
+      "district_name": "屯門",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "屯門鳴琴路95號",
+      "phone": "2164 8355, 2164 8349",
+      "facilities": [
+        "室內設施:",
+        "^訓練池 1 (長25米 x 闊25米，水深：1.1米-1.4米)",
+        "^嬉水池 (不規則形狀，水深：0米-0.5米)",
+        "^按摩池 (不規則形狀，水深：0.85米)",
+        "家庭更衣室",
+        "戶外設施:",
+        "主池 (長50米 x 闊25米，水深：1.4米-1.9米)",
+        "訓練池 2 (長25米 x 闊15米，水深：1.2米-1.4米)",
+        "習泳池 (長25米 x 闊12米，水深：0.7米-0.9米)",
+        "觀眾看台(800個座位)、電子計分板",
+        "無障礙設施：暢通易達洗手間、暢通易達升降機、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖及暢通易達停車位"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "訓練池 1",
+        "嬉水池",
+        "按摩池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放室內訓練池、按摩池及嬉水池 (其他泳池維修: 1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至9時30分\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放室內訓練池、按摩池及嬉水池\n(其他泳池維修:\n1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內訓練池、按摩池及嬉水池 (其他泳池維修: 1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放室內訓練池、按摩池及嬉水池\n(其他泳池維修:\n1.4.2027 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "室外泳池(主池、訓練池及習泳池)：11月1日至翌年4月15日\n室內訓練池、嬉水池及按摩池維修：9月1日至10月21日",
+      "cleansing": {
+        "day": 3,
+        "day_text": "逢星期三",
+        "alt_day": 1,
+        "alt_day_text": "星期一",
+        "raw": "逢星期三\n(星期一 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/tuen_mun_north_west_sp.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=43",
+      "lat": 22.40823234,
+      "lng": 113.96593219
+    },
+    {
+      "id": "loc14_1",
+      "name": "元朗游泳池",
+      "name_en": "Yuen Long Swimming Pool",
+      "district_id": "loc14",
+      "district_name": "元朗",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "元朗體育路10號",
+      "phone": "2475 0184, 2449 3506",
+      "facilities": [
+        "^主池 (長50米 x 闊21米，水深：1.4米-1.9米)",
+        "副池 (長50米 x 闊21米，水深：1.1米-1.4米)",
+        "訓練池 (長25米 x 闊11米，水深：0.9米-1.2米)",
+        "跳水池 (長11.75米 x 闊11米，水深：4.5米-4.6米)",
+        "幼童池 (不規則形狀，水深：0.18米-0.3米) 於六月至八月免費開放",
+        "觀眾看台(700個座位)、家庭更衣室",
+        "無障礙設施: 暢通易達洗手間、觸覺引路帶、1個收費停車場(設有1個暢通易達停車位)、視像火警警報、觸覺點字及觸覺平面圖",
+        "公眾授泳區：副池"
+      ],
+      "has_heated": true,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放主池 (其他泳池維修： 1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至9時30分\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）\n只開放主池\n(其他泳池維修：\n1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放主池 (其他泳池維修： 1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）\n只開放主池\n(其他泳池維修：\n1.4.2027 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-16",
+              "end": "2027-06-05"
+            }
+          ],
+          "note": "除主池外， 其他泳池開放 (主池維修： 16.4.2027 - 5.6.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）\n除主池外，\n其他泳池開放\n(主池維修：\n16.4.2027 - 5.6.2027)"
+        }
+      ],
+      "annual_maintenance": "副池、訓練池、跳水池、幼童池﹕ 11月1日至翌年4月15日\n主池：4月16日至6月5日",
+      "cleansing": {
+        "day": 3,
+        "day_text": "逢星期三",
+        "alt_day": 2,
+        "alt_day_text": "星期二",
+        "raw": "逢星期三\n(星期二 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Yuen%20Long%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=22",
+      "lat": 22.44134664,
+      "lng": 114.02138633
+    },
+    {
+      "id": "loc14_2",
+      "name": "天水圍游泳池",
+      "name_en": "Tin Shui Wai Swimming Pool",
+      "district_id": "loc14",
+      "district_name": "元朗",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "天水圍天柏路1號",
+      "phone": "2446 9057, 2446 1103",
+      "facilities": [
+        "訓練池 (長25米 x 闊22米，水深：0.93米-1.22米)",
+        "習泳池 (長20米 x 闊12米，水深：0.7米-0.93米)",
+        "嬉水池 (不規則形狀，水深：0.43米-1.1米)",
+        "大型滑水梯、家庭更衣室",
+        "無障礙設施: 斜道(習泳池)、暢通易達洗手間及更衣室、觸覺引路帶、1個收費停車場(設有1個暢通易達停車位)、視像火警警報、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": false,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 4,
+        "day_text": "逢星期四",
+        "alt_day": 5,
+        "alt_day_text": "星期五",
+        "raw": "逢星期四\n(星期五 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Tin%20Shui%20Wai%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=23",
+      "lat": 22.45617355,
+      "lng": 114.00691421
+    },
+    {
+      "id": "loc14_3",
+      "name": "屏山天水圍游泳池",
+      "name_en": "Ping Shan Tin Shui Wai Swimming Pool",
+      "district_id": "loc14",
+      "district_name": "元朗",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "天水圍聚星路1號",
+      "phone": "2856 2244, 2856 1739",
+      "facilities": [
+        "^室內訓練池 (長25米 x 闊25米，水深：1.2米)",
+        "家庭更衣室、育嬰間",
+        "無障礙設施: 升降台(訓練池)、暢通易達洗手間及更衣室、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": false,
+      "heated_summary": [
+        "室內訓練池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至9時30分\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "9月11日至10月31日",
+      "cleansing": {
+        "day": 1,
+        "day_text": "逢星期一",
+        "alt_day": 2,
+        "alt_day_text": "星期二",
+        "raw": "逢星期一\n(星期二 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Ping%20Shan%20Tin%20Siu%20Wan%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=41",
+      "lat": 22.44737013,
+      "lng": 114.00467401
+    },
+    {
+      "id": "loc14_4",
+      "name": "天秀路游泳池",
+      "name_en": "",
+      "district_id": "loc14",
+      "district_name": "元朗",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "天水圍天秀路20號",
+      "phone": "2381 1433",
+      "facilities": [
+        "室內設施:",
+        "^*訓練池 (長25米 x 闊25米，水深：1.2米-1.4米)",
+        "^按摩池 (不規則形狀，水深：0.45米-0.85米)",
+        "育嬰間",
+        "戶外設施:",
+        "*主池 (長50米 x 闊25米，水深：1.4米-1.9米)",
+        "*訓練池 (長25米 x 闊15米，水深：0.9米-1.2米)",
+        "觀眾看台(700個座位)、通用洗手間",
+        "無障礙設施: 方便通往池面的無阻通道、流動式升降台(室外主池、室外訓練池、室內訓練池)、斜道(室外訓練池)、暢通易達/家庭更衣室及洗手間、暢通易達升降機(設有廣播裝置)、視像火警警報、觸覺引路帶、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "訓練池",
+        "按摩池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放室內訓練池及室內按摩池 (室外主池及室外訓練池維修： 1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至9時30分\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）\n只開放室內訓練池及室內按摩池\n(室外主池及室外訓練池維修：\n1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內訓練池及室內按摩池 (室外主池及室外訓練池維修： 1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）\n只開放室內訓練池及室內按摩池\n(室外主池及室外訓練池維修：\n1.4.2027 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-16",
+              "end": "2027-06-05"
+            }
+          ],
+          "note": "只開放戶外泳池 (室內訓練池及室內按摩池維修：16.4.2027 - 5.6.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）\n只開放戶外泳池\n(室內訓練池及室內按摩池維修：16.4.2027 - 5.6.2027)"
+        }
+      ],
+      "annual_maintenance": "室外主池及室外訓練池﹕ 11月1日至翌年4月15日\n室內訓練池及室內按摩池：4月16日至6月5日",
+      "cleansing": {
+        "day": 2,
+        "day_text": "逢星期二",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期二\n(星期三 ※)\n備註\n^\n在十一月至翌年四月中期間會提供暖水游泳池設施。\n*\n設有專供殘疾人士使用的升降台"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Tin%20Sau%20Road%20SP.JPG",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?dist=loc14",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "loc18_1",
+      "name": "梅窩游泳池",
+      "name_en": "Mui Wo Swimming Pool",
+      "district_id": "loc18",
+      "district_name": "離島",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "大嶼山梅窩銀石街5號",
+      "phone": "2984 2496, 2984 2573",
+      "facilities": [
+        "訓練池 (長25米 x 闊11米，水深: 0.93米-1.25米)",
+        "觀眾看台(120個座位)、家庭更衣室、更衣室及洗手間",
+        "無障礙設施:暢通易達洗手間、觸覺引路帶、觸覺點字平面圖、火警視像警報系統"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": false,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修1.11.2026 - 31.3.2027",
+          "raw_text": "維修1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "08:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第一節",
+              "start": "08:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "星期一、二、三和日 星期五 (是日為每周大清潔行動日，如適逢公眾假期，將改在星期四進行。)",
+          "raw_text": "星期一、二、三和日\n第一節：上午8時30分至中午12時\n第二節：下午1時至6時\n第三節：暫停開放\n星期四及六\n第一節：上午8時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n星期五\n(是日為每周大清潔行動日，如適逢公眾假期，將改在星期四進行。)\n第一節：暫停開放\n第二節：暫停開放\n第三節：晚上7時至10時"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 5,
+        "day_text": "逢星期五",
+        "alt_day": 4,
+        "alt_day_text": "星期四",
+        "raw": "逢星期五\n(星期四 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Mui%20Wo%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=19",
+      "lat": 22.26640705,
+      "lng": 113.99596529
+    },
+    {
+      "id": "loc18_2",
+      "name": "東涌游泳池",
+      "name_en": "Tung Chung Swimming Pool",
+      "district_id": "loc18",
+      "district_name": "離島",
+      "region": "新界",
+      "is_focus_district": false,
+      "address": "東涌達東路5號",
+      "phone": "2109 9107, 2109 0147",
+      "facilities": [
+        "室內設施:",
+        "*^主池 (長50米 x 闊25米，水深：1.4米-1.9米)",
+        "觀眾看台(1,000個座位)、電子計分板、家庭更衣室",
+        "戶外設施:",
+        "*訓練池 (長25米 x 闊25米，水深：0.9米-1.2米)",
+        "無障礙設施: 升降台(主池及訓練池)、斜道(訓練池)、淋浴格、暢通易達洗手間、暢通易達升降機(設有廣播裝置)、觸覺引路帶、觸覺點字平面圖、火警視像警報系統"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:30"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放室內主池 (戶外泳池維修：1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至9時30分\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放室內主池\n(戶外泳池維修：1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內主池 (戶外訓練池維修：1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放室內主池\n(戶外訓練池維修：1.4.2027 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "主池： 9月11日至10月31日\n訓練池： 11月1日至翌年4月15日",
+      "cleansing": {
+        "day": 2,
+        "day_text": "逢星期二",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期二\n(星期三 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Tung-Chung-SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=38",
+      "lat": 22.2893242,
+      "lng": 113.93811062
+    },
+    {
+      "id": "loc6_1",
+      "name": "荔枝角公園游泳池",
+      "name_en": "Lai Chi Kok Park Swimming Pool",
+      "district_id": "loc6",
+      "district_name": "深水埗",
+      "region": "九龍",
+      "is_focus_district": true,
+      "address": "九龍荔枝角荔灣道1號",
+      "phone": "2745 5234，2742 8387",
+      "facilities": [
+        "戶外泳池 :",
+        "^主池 (長50米 x 闊25米，水深：1.4米-1.93米)",
+        "訓練池 (長25米 x 闊11米，水深：0.91米-1.22米)",
+        "*習泳池 1 (長20米 x 闊12米，水深：0.83米-0.89米)",
+        "習泳池 2 (長20米 x 闊12米，水深：0.68米-0.73米)",
+        "跳水池 (長11.75米 x 闊11米，水深：4.4米-4.6米)",
+        "戲水池 (不規則形狀，水深：0.1米-0.37米)",
+        "室內泳池 :",
+        "^副池 (長50米 x 闊21米，水深：1.1米-1.4米)",
+        "觀眾看台(800個座位)、電子計分板、家庭更衣室",
+        "無障礙設施：方便通往池面的無阻通道、升降台(習泳池)、",
+        "淋浴格、暢通易達洗手間及淋浴間、觸覺點字及觸覺平面圖、觸覺引路帶、視像火警警報系統",
+        "公眾授泳區：副池及習泳池2"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池",
+        "副池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放戶外主池、室內副池 (跳水池、訓練池、習泳池及戲水池維修：1.11.2026-31.3.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至9時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放戶外主池、室內副池\n(跳水池、訓練池、習泳池及戲水池維修：1.11.2026-31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放戶外主池、室內副池 (跳水池、訓練池、習泳池及戲水池維修：1.4.2027 -15.4.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放戶外主池、室內副池\n(跳水池、訓練池、習泳池及戲水池維修：1.4.2027 -15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-16",
+              "end": "2027-06-05"
+            }
+          ],
+          "note": "只開放訓練池、習泳池及戲水池 (主池、副池及跳水池維修：16.4.2027- 5.6.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）\n只開放訓練池、習泳池及戲水池\n(主池、副池及跳水池維修：16.4.2027- 5.6.2027)"
+        }
+      ],
+      "annual_maintenance": "跳水池、訓練池、習泳池、戲水池：\n11月1日至翌年4月15日\n主池、副池、跳水池 :\n4月16日至6月5日",
+      "cleansing": {
+        "day": 3,
+        "day_text": "逢星期三",
+        "alt_day": 2,
+        "alt_day_text": "星期二",
+        "raw": "逢星期三\n(星期二 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Lai%20Chi%20Kok%20Park%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=8",
+      "lat": 22.34032545,
+      "lng": 114.1372749
+    },
+    {
+      "id": "loc6_2",
+      "name": "深水埗公園游泳池",
+      "name_en": "Sham Shui Po Park Swimming Pool",
+      "district_id": "loc6",
+      "district_name": "深水埗",
+      "region": "九龍",
+      "is_focus_district": true,
+      "address": "九龍深水埗荔枝角道733號",
+      "phone": "2360 2329，2708 7514",
+      "facilities": [
+        "^主池 (長50米 x 闊25米，水深：1.4米-1.93米)",
+        "副池 (長50米 x 闊21米，水深：1.1米-1.4米)",
+        "訓練池 (長25米 x 闊11米，水深：0.9米-1.2米)",
+        "習泳池 1 (長20米 x 闊12米，水深：0.8米-1米)",
+        "習泳池 2 (長20米 x 闊12米，水深：0.8米-1米)",
+        "跳水池 (長11.75米 x 闊11米，水深：4.4米-4.6米)",
+        "兒童池 (圓形，水深：0.3米)",
+        "戲水池 (不規則形狀，水深：0.1米-0.37米)",
+        "觀眾看台(750個座位)、家庭更衣室",
+        "無障礙設施：方便通往池面的無阻通道、暢通易達洗手間及淋浴間、觸覺引路帶、視像火警警報系統，以及觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": true,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2
+          ],
+          "start_month": 11,
+          "end_month": 2,
+          "colspan": 15,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "21:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-02-23"
+            }
+          ],
+          "note": "只開放主池 (其他泳池維修： 1.11.2026 - 23.2.2027) 備註：在延長休池時段試行計劃下，主池於冬季開放期間(即由11月至翌年2月)星期一至五下午5時6時(公眾假期除外)其中6條泳線會供合資格團體租用，另外4條泳線(包括1條循環泳線)開放予市民使用。",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至9時\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）\n只開放主池\n(其他泳池維修：\n1.11.2026 - 23.2.2027)\n備註：在延長休池時段試行計劃下，主池於冬季開放期間(即由11月至翌年2月)星期一至五下午5時6時(公眾假期除外)其中6條泳線會供合資格團體租用，另外4條泳線(包括1條循環泳線)開放予市民使用。"
+        },
+        {
+          "months": [
+            2,
+            3,
+            4
+          ],
+          "start_month": 2,
+          "end_month": 4,
+          "colspan": 7,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2027-02-24",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "維修： 24.2.2027 - 15.4.2027",
+          "raw_text": "維修：\n24.2.2027 - 15.4.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至6時\n第三節：\n晚上7時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "全池: 2月24日至4月15日\n除主池外，其他泳池: 11月1日至翌年2月23日",
+      "cleansing": {
+        "day": 5,
+        "day_text": "逢星期五",
+        "alt_day": 2,
+        "alt_day_text": "星期二",
+        "raw": "逢星期五\n(星期二 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Sham%20Shui%20Po%20Park%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=9",
+      "lat": 22.33113839,
+      "lng": 114.15499722
+    },
+    {
+      "id": "loc6_3",
+      "name": "李鄭屋游泳池",
+      "name_en": "Lei Cheng Uk Swimming Pool",
+      "district_id": "loc6",
+      "district_name": "深水埗",
+      "region": "九龍",
+      "is_focus_district": true,
+      "address": "九龍深水埗廣利道25號",
+      "phone": "2387 4224，2708 1204",
+      "facilities": [
+        "主池 (長50米 x 闊21米，水深：1.37米-1.93米)",
+        "副池 (長50米 x 闊20米，水深：1.07米-1.37米)",
+        "*習泳池 1 (長18.2米 x 闊12.1米，水深：0.84米-1.07米)",
+        "習泳池 2 (長18.2米 x 闊12.1米，水深：0.69米-0.91米)",
+        "習泳池 3 (長18.2米 x 闊12.1米，水深：0.69米-0.91米)",
+        "跳水池 (長10.6米 x 闊10.6米，水深：3.5米-3.61米)",
+        "兒童池 (不規則形狀，水深：0.28米-0.33米)",
+        "觀眾看台(700個座位)、家庭更衣室",
+        "無障礙設施：方便通往池面的無阻通道、暢通易達洗手間及淋浴間、暢通易達升降台(習泳池)、觸覺引路帶、視像火警警報系統，以及觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start_month": 11,
+          "end_month": 4,
+          "colspan": 22,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 4,
+        "day_text": "逢星期四",
+        "alt_day": 2,
+        "alt_day_text": "星期二",
+        "raw": "逢星期四\n(星期二 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Lei%20Cheng%20Uk%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=10",
+      "lat": 22.33882331,
+      "lng": 114.16212313
+    },
+    {
+      "id": "loc5_1",
+      "name": "九龍公園游泳池",
+      "name_en": "Kowloon Park Swimming Pool",
+      "district_id": "loc5",
+      "district_name": "油尖旺",
+      "region": "九龍",
+      "is_focus_district": true,
+      "address": "九龍尖沙咀柯士甸道22號九龍公園",
+      "phone": "2724 3577",
+      "facilities": [
+        "室內設施:",
+        "^主池 (長50米 x 闊25米，水深：1.2米-2.5米)",
+        "^室內第一層訓練池 (長25米 x 闊10米，水深：1.2米)",
+        "*^室內第二層訓練池 (長25米 x 闊12.5米，水深：1.2米)",
+        "^跳水池 (長21米 x 闊15米，水深：5米)",
+        "觀眾看台(1689個座位)、電子計分板、家庭更衣室、育嬰室",
+        "戶外設施:",
+        "戲水池 (不規則形狀，水深：0.6米)",
+        "嬉水池一號 (不規則形狀，水深：0米-1.4米)",
+        "嬉水池二號 (不規則形狀，水深：0米-1.5米)",
+        "嬉水池三號 (不規則形狀，水深：0米-1.1米)",
+        "無障礙設施: 方便通往池面的無阻通道、升降台(室內第二層訓練池)、暢通易達洗手間、暢通易達升降台(設有廣播裝置)、觸覺引路帶、觸覺點字、觸覺平面圖及暢通易達停車位(2個專用停車位)"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池",
+        "室內第一層訓練池",
+        "室內第二層訓練池",
+        "跳水池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start_month": 11,
+          "end_month": 4,
+          "colspan": 22,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修: 1.11.2026 - 15.4.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至10時\n（暫停開放時間：中午12時至下午1時及下午5時至6時）\n只開放室內泳池\n(戶外泳池維修: 1.11.2026 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-16",
+              "end": "2027-06-05"
+            }
+          ],
+          "note": "只開放戶外泳池 (室內泳池維修：16.4.2027 - 5.6.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時\n及下午5時至6時）\n只開放戶外泳池\n(室內泳池維修：16.4.2027 - 5.6.2027)"
+        }
+      ],
+      "annual_maintenance": "室內泳池﹕ 4月16日至6月5日\n戶外泳池﹕ 11月1日至翌年4月15日",
+      "cleansing": {
+        "day": 2,
+        "day_text": "逢星期二",
+        "alt_day": 4,
+        "alt_day_text": "星期四",
+        "raw": "逢星期二\n(星期四 ※)"
+      },
+      "notices": [
+        {
+          "period": "2026/12/16 08:00 - 2026/12/16 22:00",
+          "start_iso": "2026-12-16T08:00",
+          "end_iso": "2026-12-16T22:00",
+          "facility": "跳水池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 2026年香港公開跳水錦標賽\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2026/12/17 08:00 - 2026/12/17 22:00",
+          "start_iso": "2026-12-17T08:00",
+          "end_iso": "2026-12-17T22:00",
+          "facility": "跳水池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 2026年香港公開跳水錦標賽\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2026/12/18 08:00 - 2026/12/18 22:00",
+          "start_iso": "2026-12-18T08:00",
+          "end_iso": "2026-12-18T22:00",
+          "facility": "跳水池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 2026年香港公開跳水錦標賽\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2026/12/19 08:00 - 2026/12/19 22:00",
+          "start_iso": "2026-12-19T08:00",
+          "end_iso": "2026-12-19T22:00",
+          "facility": "跳水池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 2026年香港公開跳水錦標賽\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2026/12/20 08:00 - 2026/12/20 22:00",
+          "start_iso": "2026-12-20T08:00",
+          "end_iso": "2026-12-20T22:00",
+          "facility": "跳水池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 2026年香港公開跳水錦標賽\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2027/01/06 08:00 - 2027/01/06 19:00",
+          "start_iso": "2027-01-06T08:00",
+          "end_iso": "2027-01-06T19:00",
+          "facility": "主池, 跳水池, 室內第一層訓練池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 基督教崇真中學"
+        },
+        {
+          "period": "2027/01/08 08:00 - 2027/01/08 19:00",
+          "start_iso": "2027-01-08T08:00",
+          "end_iso": "2027-01-08T19:00",
+          "facility": "主池, 跳水池, 室內第一層訓練池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 滙基書院（東九龍）"
+        },
+        {
+          "period": "2027/01/11 08:00 - 2027/01/11 14:00",
+          "start_iso": "2027-01-11T08:00",
+          "end_iso": "2027-01-11T14:00",
+          "facility": "主池, 跳水池, 室內第一層訓練池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 聖傑靈女子中學"
+        },
+        {
+          "period": "2027/01/15 08:00 - 2027/01/15 19:00",
+          "start_iso": "2027-01-15T08:00",
+          "end_iso": "2027-01-15T19:00",
+          "facility": "主池, 跳水池, 室內第一層訓練池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 喇沙小學"
+        },
+        {
+          "period": "2027/01/17 08:00 - 2027/01/17 22:00",
+          "start_iso": "2027-01-17T08:00",
+          "end_iso": "2027-01-17T22:00",
+          "facility": "跳水池",
+          "reason": "水運會",
+          "remark": "主辦項目 : 香港跳水計分賽（第一部分）\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2027/01/20 08:00 - 2027/01/20 14:00",
+          "start_iso": "2027-01-20T08:00",
+          "end_iso": "2027-01-20T14:00",
+          "facility": "主池, 跳水池, 室內第一層訓練池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 德信學校"
+        },
+        {
+          "period": "2027/01/22 08:00 - 2027/01/22 14:00",
+          "start_iso": "2027-01-22T08:00",
+          "end_iso": "2027-01-22T14:00",
+          "facility": "主池, 跳水池, 室內第一層訓練池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 瑪利諾修院學校(小學部)"
+        },
+        {
+          "period": "2027/01/27 08:00 - 2027/01/27 19:00",
+          "start_iso": "2027-01-27T08:00",
+          "end_iso": "2027-01-27T19:00",
+          "facility": "主池, 跳水池, 室內第一層訓練池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 聖若瑟英文小學"
+        },
+        {
+          "period": "2027/01/29 08:00 - 2027/01/29 19:00",
+          "start_iso": "2027-01-29T08:00",
+          "end_iso": "2027-01-29T19:00",
+          "facility": "主池, 跳水池, 室內第一層訓練池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 聖方濟各英文小學"
+        }
+      ],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Kowloon%20Park%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=11",
+      "lat": 22.30187157,
+      "lng": 114.17038187
+    },
+    {
+      "id": "loc5_2",
+      "name": "大角咀游泳池",
+      "name_en": "Tai Kok Tsui Swimming Pool",
+      "district_id": "loc5",
+      "district_name": "油尖旺",
+      "region": "九龍",
+      "is_focus_district": true,
+      "address": "九龍大角咀福全街63號大角咀市政大廈4樓",
+      "phone": "2393 1237",
+      "facilities": [
+        "室內設施:",
+        "*^訓練池 (長25米 x 闊14米，水深：1.2米-1.5米)",
+        "^嬉水池 (不規則形狀，水深：0.4米)",
+        "家庭更衣室",
+        "無障礙設施: 方便通往池面的無阻通道、暢通易達升降台(訓練池)、暢通易達洗手間及淋浴間、暢通易達升降機(設有廣播裝置)、觸覺引路帶、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": false,
+      "heated_summary": [
+        "訓練池",
+        "嬉水池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start_month": 11,
+          "end_month": 5,
+          "colspan": 28,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時\n及下午5時至6時）"
+        }
+      ],
+      "annual_maintenance": "9月11日至10月31日",
+      "cleansing": {
+        "day": 1,
+        "day_text": "逢星期一",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期一\n(星期三 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Tai%20Kok%20Tsui%20SP.JPG",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=37",
+      "lat": 22.32203372,
+      "lng": 114.16287227
+    },
+    {
+      "id": "loc7_1",
+      "name": "大環山游泳池",
+      "name_en": "Tai Wan Shan Swimming Pool",
+      "district_id": "loc7",
+      "district_name": "九龍城",
+      "region": "九龍",
+      "is_focus_district": false,
+      "address": "九龍紅磡環海街7號",
+      "phone": "2333 1335, 2334 1570",
+      "facilities": [
+        "主池 (長50米 x 闊21米，水深：1.4米-1.93米)",
+        "*副池 (長50米 x 闊21米，水深：1.1米-1.43米)",
+        "習泳池 1 (長18.3米 x 闊12.2米，水深：0.84米-1.06米)",
+        "習泳池 2 (長18.3米 x 闊12.2米，水深：0.84米-1.06米)",
+        "習泳池 3 (長18.3米 x 闊12.2米，水深：0.68米-0.91米)",
+        "跳水池 (長11.75米 x 闊11.75米，水深：4.38米-4.5米)",
+        "嬉水池 1 (不規則形狀，水深：0.13米-0.29米)",
+        "嬉水池 2&3 (不規則形狀，水深：0.14米-0.45米)",
+        "觀眾看台(800個座位)、電子計分板、家庭更衣室",
+        "無障礙設施：方便通往池面的無阻通道、升降台、觸覺引路帶、視像火警警報、淋浴格、洗手間(設有暢通易達洗手間)、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 (1.11.2026 - 31.3.2027)",
+          "raw_text": "維修\n(1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至10時\n（暫停開放時間：中午12時至下午1時及下午5時至6時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 4,
+        "day_text": "逢星期四",
+        "alt_day": 5,
+        "alt_day_text": "星期五",
+        "raw": "逢星期四\n(星期五 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/twssp.JPG",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=12",
+      "lat": 22.30510662,
+      "lng": 114.19230722
+    },
+    {
+      "id": "loc7_2",
+      "name": "何文田游泳池",
+      "name_en": "Ho Man Tin Swimming Pool",
+      "district_id": "loc7",
+      "district_name": "九龍城",
+      "region": "九龍",
+      "is_focus_district": false,
+      "address": "九龍何文田忠義街1號",
+      "phone": "2715 0139",
+      "facilities": [
+        "室內設施:",
+        "^嬉水池 1 (不規則形狀，水深：0.9米-1.2米)",
+        "^嬉水池 2 (不規則形狀，水深：0.38米)",
+        "家庭更衣室",
+        "戶外設施:",
+        "嬉水池 3 (不規則形狀，水深：0.9米-1.2米)",
+        "嬉水池 4 (不規則形狀，水深：0.38米)",
+        "無障礙設施： 方便通往池面的無阻通道、指示大樓主要設施的觸覺引路帶及觸覺平面圖、視像火警警報、淋浴格、洗手間(設有暢通易達洗手間)、1個專用車位(設有暢通易達停車位)"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": false,
+      "heated_summary": [
+        "嬉水池 1",
+        "嬉水池 2"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "21:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修： 1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至9時\n（暫停開放時間： 中午12時至下午1時及下午5時至6時）\n只開放室內泳池\n(戶外泳池維修： 1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修： 1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時\n及下午5時至6時）\n只開放室內泳池\n(戶外泳池維修：\n1.4.2027 -\n15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時\n及下午5時至6時）"
+        }
+      ],
+      "annual_maintenance": "室內泳池：9月11日至10月31日戶外泳池：9月11日至翌年4月15日",
+      "cleansing": {
+        "day": 3,
+        "day_text": "逢星期三",
+        "alt_day": 2,
+        "alt_day_text": "星期二",
+        "raw": "逢星期三\n(星期二 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Ho%20Man%20Tin%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=13",
+      "lat": 22.31226858,
+      "lng": 114.18103704
+    },
+    {
+      "id": "loc7_3",
+      "name": "九龍仔游泳池",
+      "name_en": "Kowloon Tsai Swimming Pool",
+      "district_id": "loc7",
+      "district_name": "九龍城",
+      "region": "九龍",
+      "is_focus_district": false,
+      "address": "九龍延文禮士道13號九龍仔公園",
+      "phone": "2336 5817, 2336 5790",
+      "facilities": [
+        "室內設施:",
+        "^*主池 (長50米 x 闊25米，水深：1.4米-1.9米)",
+        "觀眾看台(1200個座位)、電子計分板、家庭更衣室",
+        "戶外設施：",
+        "訓練池(長25米 x 闊25米，水深：0.9米-1.2米)",
+        "嬉水池 (不規則形狀，水深：0.4米)",
+        "無障礙設施：",
+        "方便通往池面的無阻通道、流動式升降台(室內主池)、暢通易達/家庭更衣室及洗手間、暢通易達升降機、視像火警警報、觸覺引路帶、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "21:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修：1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至9時\n（暫停開放時間：\n中午12時至下午1時及\n下午5時至6時）\n只開放室內泳池\n(戶外泳池維修：1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修：1.4.2027 - 15.4.2027 )",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午5時至6時）\n只開放室內泳池\n(戶外泳池維修：1.4.2027 - 15.4.2027 )"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-16",
+              "end": "2027-06-05"
+            }
+          ],
+          "note": "只開放戶外泳池 (室內主池維修：16.4.2027 - 5.6.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午5時至6時）\n只開放戶外泳池\n(室內主池維修：16.4.2027 - 5.6.2027)"
+        }
+      ],
+      "annual_maintenance": "室內主池﹕ 4月16日至6月5日 (由2027年開始)\n戶外泳池﹕ 11月1日至翌年4月15日",
+      "cleansing": {
+        "day": 1,
+        "day_text": "逢星期一",
+        "alt_day": 2,
+        "alt_day_text": "星期二",
+        "raw": "逢星期一\n(星期二 ※)"
+      },
+      "notices": [
+        {
+          "period": "2027/01/16 07:30 - 2027/01/16 18:00",
+          "start_iso": "2027-01-16T07:30",
+          "end_iso": "2027-01-16T18:00",
+          "facility": "主池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 香港拯溺總會"
+        },
+        {
+          "period": "2027/01/23 07:30 - 2027/01/23 18:00",
+          "start_iso": "2027-01-23T07:30",
+          "end_iso": "2027-01-23T18:00",
+          "facility": "主池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 香港拯溺總會"
+        },
+        {
+          "period": "2027/02/26 07:30 - 2027/02/26 19:00",
+          "start_iso": "2027-02-26T07:30",
+          "end_iso": "2027-02-26T19:00",
+          "facility": "主池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 保良局顏寶鈴書院"
+        },
+        {
+          "period": "2027/03/23 07:30 - 2027/03/23 16:00",
+          "start_iso": "2027-03-23T07:30",
+          "end_iso": "2027-03-23T16:00",
+          "facility": "主池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 九龍塘官立小學"
+        },
+        {
+          "period": "2027/06/11 07:30 - 2027/06/11 18:00",
+          "start_iso": "2027-06-11T07:30",
+          "end_iso": "2027-06-11T18:00",
+          "facility": "主池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 香港澳洲國際學校"
+        },
+        {
+          "period": "2027/06/16 07:30 - 2027/06/16 15:00",
+          "start_iso": "2027-06-16T07:30",
+          "end_iso": "2027-06-16T15:00",
+          "facility": "主池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 華德學校"
+        },
+        {
+          "period": "2027/06/25 07:30 - 2027/06/25 17:00",
+          "start_iso": "2027-06-25T07:30",
+          "end_iso": "2027-06-25T17:00",
+          "facility": "主池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 拔萃女小學"
+        },
+        {
+          "period": "2027/06/30 07:30 - 2027/06/30 15:00",
+          "start_iso": "2027-06-30T07:30",
+          "end_iso": "2027-06-30T15:00",
+          "facility": "主池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 九龍塘天主教華德學校"
+        },
+        {
+          "period": "2027/08/21 07:30 - 2027/08/21 22:00",
+          "start_iso": "2027-08-21T07:30",
+          "end_iso": "2027-08-21T22:00",
+          "facility": "主池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2027/09/04 07:30 - 2027/09/04 22:00",
+          "start_iso": "2027-09-04T07:30",
+          "end_iso": "2027-09-04T22:00",
+          "facility": "主池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2027/09/18 07:30 - 2027/09/18 22:00",
+          "start_iso": "2027-09-18T07:30",
+          "end_iso": "2027-09-18T22:00",
+          "facility": "主池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 中國香港游泳總會"
+        }
+      ],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Kowloon%20Tsai%20SP.JPG",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=14",
+      "lat": 22.33312911,
+      "lng": 114.18461757
+    },
+    {
+      "id": "loc9_1",
+      "name": "佐敦谷游泳池",
+      "name_en": "Jordan Valley Swimming Pool",
+      "district_id": "loc9",
+      "district_name": "觀塘",
+      "region": "九龍",
+      "is_focus_district": false,
+      "address": "九龍牛頭角彩霞道6號",
+      "phone": "2305 5919, 2305 5920",
+      "facilities": [
+        "*訓練池 (長25 x 闊11米，水深：1米-1.4米) (不規則形狀，水深：0.8米)",
+        "嬉水池1 (不規則形狀，水深：0.6米)",
+        "嬉水池2&3 (不規則形狀，水深：0.2米-0.6米)",
+        "嬉水池4 (不規則形狀，水深：0.2米-0.3米)",
+        "家庭更衣室",
+        "無障礙設施: 方便通往池面的無阻通道、升降台(訓練池)、淋浴格、暢通易達洗手間、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖、1個專用車位(設有暢通易達停車位)"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": false,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 2,
+        "day_text": "逢星期二",
+        "alt_day": 4,
+        "alt_day_text": "星期四",
+        "raw": "逢星期二\n(星期四 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Jordon%20Valley%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=17",
+      "lat": 22.32359402,
+      "lng": 114.21828126
+    },
+    {
+      "id": "loc9_2",
+      "name": "觀塘游泳池",
+      "name_en": "Kwun Tong Swimming Pool",
+      "district_id": "loc9",
+      "district_name": "觀塘",
+      "region": "九龍",
+      "is_focus_district": false,
+      "address": "九龍觀塘翠屏道2號",
+      "phone": "2717 9022，2347 8140",
+      "facilities": [
+        "室內設施：",
+        "*^主池 (長50.03米 x 闊25米，水深：1.4米-1.9米)",
+        "^訓練池 (長25米 x 闊30米，水深：1.2米)",
+        "觀眾看台(1492個座位)、",
+        "電子計分板、家庭更衣室",
+        "戶外設施：",
+        "副池 (長50米 x 闊21米，水深：1.1米-1.4米)",
+        "習泳池 1&2 (長25米 x 闊12.5米，水深：0.7米-0.9米)",
+        "日光浴場",
+        "無障礙設施：方便通往池面的無阻通道、升降台(主池)、斜道(訓練池、副池及習泳池)、淋浴格、暢通易達洗手間、暢通易達升降機 (設有廣播裝置)、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖、聆聽輔助系統",
+        "公眾授泳區：訓練池"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池",
+        "訓練池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12
+          ],
+          "start_month": 11,
+          "end_month": 12,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修：1.11.2026 - 15.4.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間： 中午12時\n至下午1時及下午6時至7時）\n只開放室內泳池\n(戶外泳池維修：1.11.2026 - 15.4.2027)"
+        },
+        {
+          "months": [
+            1,
+            2
+          ],
+          "start_month": 1,
+          "end_month": 2,
+          "colspan": 7,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2027-01-02",
+              "end": "2027-02-21"
+            }
+          ],
+          "note": "維修 2.1.2027 - 21.2.2027",
+          "raw_text": "維修\n2.1.2027 - 21.2.2027"
+        },
+        {
+          "months": [
+            2,
+            3,
+            4
+          ],
+          "start_month": 2,
+          "end_month": 4,
+          "colspan": 7,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修：1.11.2026 - 15.4.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間： 中午12時\n至下午1時及下午6時至7時）\n只開放室內泳池\n(戶外泳池維修：1.11.2026 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "戶外泳池：11月1日至翌年4月15日\n室內泳池：1月2日至2月21日",
+      "cleansing": {
+        "day": 3,
+        "day_text": "逢星期三",
+        "alt_day": 5,
+        "alt_day_text": "星期五",
+        "raw": "逢星期三\n(星期五 ※)"
+      },
+      "notices": [
+        {
+          "period": "2026/12/18 07:30 - 2026/12/18 14:00",
+          "start_iso": "2026-12-18T07:30",
+          "end_iso": "2026-12-18T14:00",
+          "facility": "主池",
+          "reason": "學校水運會",
+          "remark": "主辦項目 : 學校水運會\n主辦機構 : 啟思小學"
+        },
+        {
+          "period": "2026/12/28 07:30 - 2026/12/28 16:00",
+          "start_iso": "2026-12-28T07:30",
+          "end_iso": "2026-12-28T16:00",
+          "facility": "主池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 游泳比賽\n主辦機構 : 香港游泳協會慈善有限公司"
+        }
+      ],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/kwun_tong_sp.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=18",
+      "lat": 22.31079517,
+      "lng": 114.22994334
+    },
+    {
+      "id": "loc9_3",
+      "name": "藍田游泳池",
+      "name_en": "Lam Tin Swimming Pool",
+      "district_id": "loc9",
+      "district_name": "觀塘",
+      "region": "九龍",
+      "is_focus_district": false,
+      "address": "九龍藍田慶田街1號藍田綜合大樓1樓",
+      "phone": "2205 6535, 2205 6711",
+      "facilities": [
+        "室內設施:",
+        "*^訓練池 (長25米 x 闊25米，水深：1.2米-1.4米)",
+        "*^習泳池 (長25米 x 闊10米，水深：0.7米-0.9米)",
+        "家庭更衣室",
+        "戶外設施:",
+        "日光浴場",
+        "無障礙設施: 方便通往池面的無阻通道、升降台(訓練池及習泳池)、淋浴格、暢通易達洗手間、暢通易達升降機(設有廣播裝置)、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖、聆聽輔助系統"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": false,
+      "heated_summary": [
+        "訓練池",
+        "習泳池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start_month": 11,
+          "end_month": 4,
+          "colspan": 22,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n（暫停開放時間：中午12時至下午1時及下午6時至7時)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2027-04-16",
+              "end": "2027-06-05"
+            }
+          ],
+          "note": "維修 16.4.2027-5.6.2027",
+          "raw_text": "維修\n16.4.2027-5.6.2027"
+        }
+      ],
+      "annual_maintenance": "4月16日至6月5日",
+      "cleansing": {
+        "day": 4,
+        "day_text": "逢星期四",
+        "alt_day": 1,
+        "alt_day_text": "星期一",
+        "raw": "逢星期四\n(星期一 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/lam_tin_sp.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=42",
+      "lat": 22.31010533,
+      "lng": 114.23739676
+    },
+    {
+      "id": "loc8_1",
+      "name": "摩士公園游泳池",
+      "name_en": "Morse Park Swimming Pool",
+      "district_id": "loc8",
+      "district_name": "黃大仙",
+      "region": "九龍",
+      "is_focus_district": false,
+      "address": "九龍黃大仙鳳舞街80號",
+      "phone": "2320 2023, 2324 1795",
+      "facilities": [
+        "室內設施:",
+        "*^副池(長50米x 闊21米，水深：1.1米-1.4米)",
+        "家庭更衣室",
+        "戶外設施:",
+        "主池 (長50米 x 闊21米，水深：1.37米-1.9米)",
+        "習泳池 1 (長18米 x 闊12米，水深：0.84米-1.07米)",
+        "習泳池 2 (長18米 x 闊12米，水深：0.69米-0.9米)",
+        "習泳池 3 (長18米 x 闊12米，水深：0.69米-0.9米)",
+        "兒童池(不規則形狀，水深：0.1米-0.4米)",
+        "跳水池(只供團體租用) (長12米 x 闊11.25米，水深：3.5米-3.61米)",
+        "觀眾看台(800個座位)、電子計分板、育嬰室",
+        "無障礙設施: 方便通往池面的無阻通道、升降台(副池、習泳池 3)、淋浴格、洗手間(設有暢通易達洗手間)、暢通易達升降機、1個專用車位(設有暢通易達停車位)、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "副池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "21:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修：1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至9時\n（暫停開放時間：\n中午12時至下午1時及\n下午5時至6時）\n只開放室內泳池\n(戶外泳池維修：1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修：1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午5時至6時）\n只開放室內泳池\n(戶外泳池維修：1.4.2027 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-16",
+              "end": "2027-06-05"
+            }
+          ],
+          "note": "只開放戶外泳池 (室內泳池維修： 16.4.2027 - 5.6.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午5時至6時）\n只開放戶外泳池\n(室內泳池維修：\n16.4.2027 - 5.6.2027)"
+        }
+      ],
+      "annual_maintenance": "戶外泳池: 11月1日至翌年4月15日\n室內副池: 4月16日至6月5日",
+      "cleansing": {
+        "day": 5,
+        "day_text": "逢星期五",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期五\n(星期三 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Morse%20Park%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=15",
+      "lat": 22.34089591,
+      "lng": 114.19056091
+    },
+    {
+      "id": "loc8_2",
+      "name": "斧山道游泳池",
+      "name_en": "Hammer Hill Road Swimming Pool",
+      "district_id": "loc8",
+      "district_name": "黃大仙",
+      "region": "九龍",
+      "is_focus_district": false,
+      "address": "九龍黃大仙龍翔道30號",
+      "phone": "2350 6173, 2350 6062",
+      "facilities": [
+        "室內設施:",
+        "*^訓練池 (長25米 x 闊11米，水深：1米-1.4米)",
+        "^嬉水池 1 (不規則形狀，水深：0.4米)",
+        "家庭更衣室",
+        "戶外設施:",
+        "戲水池 (不規則形狀，水深：0.3米)",
+        "嬉水池 2 (不規則形狀，水深：0.6米)",
+        "嬉水池 3 (不規則形狀，水深：0.4米)",
+        "韻律噴泉",
+        "無障礙設施: 方便通往池面的無阻通道、升降台(訓練池)、",
+        "淋浴格、洗手間(設有暢通易達洗手間)、1個專用車位(設有暢通易達停車位)、",
+        "觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": false,
+      "heated_summary": [
+        "訓練池",
+        "嬉水池 1"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "21:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修：1.11.2026 - 31.3.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至9時\n（暫停開放時間：\n中午12時至下午1時及\n下午5時至6時）\n只開放室內泳池\n(戶外泳池維修：1.11.2026 - 31.3.2027)"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 2,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-04-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內泳池 (戶外泳池維修：1.4.2027 - 15.4.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午5時至6時）\n只開放室內泳池\n(戶外泳池維修：1.4.2027 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 3,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午5時至6時）"
+        },
+        {
+          "months": [
+            5
+          ],
+          "start_month": 5,
+          "end_month": 5,
+          "colspan": 3,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-05-11",
+              "end": "2027-06-30"
+            }
+          ],
+          "note": "只開放戶外泳池 (室內泳池維修： 11.5.2027 - 30.6.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時及\n下午5時至6時）\n只開放戶外泳池\n(室內泳池維修：\n11.5.2027 - 30.6.2027)"
+        }
+      ],
+      "annual_maintenance": "戶外泳池：11月1日至翌年4月15日\n室內泳池：5月11日至6月30日",
+      "cleansing": {
+        "day": 1,
+        "day_text": "逢星期一",
+        "alt_day": 2,
+        "alt_day_text": "星期二",
+        "raw": "逢星期一\n(星期二 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Hammer%20Hill%20Rd%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=16",
+      "lat": 22.33756151,
+      "lng": 114.20645519
+    },
+    {
+      "id": "loc3_1",
+      "name": "堅尼地城游泳池",
+      "name_en": "Kennedy Town Swimming Pool",
+      "district_id": "loc3",
+      "district_name": "中西區",
+      "region": "香港島",
+      "is_focus_district": false,
+      "address": "香港堅尼地城西祥街北2號",
+      "phone": "2817 7973, 2817 4504",
+      "facilities": [
+        "室內設施:",
+        "*^副池 (長50米 x 闊15米，水深：1.2米-1.4米)",
+        "*^訓練池 (長25米 x 闊12.5米，水深：0.9米-1.2米)",
+        "*^按摩池 (水深：0.85米)",
+        "家庭更衣室",
+        "戶外設施:",
+        "*副池 (長50米 x 闊25米，水深：1.1米-1.4米)",
+        "嬉水池 (不規則形狀，水深：0米-0.85米)",
+        "無障礙設施: 方便通往池面的無阻通道、暢通易達升降台(副池、訓練池及按摩池)、暢通易達洗手間及更衣室、暢通易達升降機 (設有廣播裝置)、觸覺引路帶、視像火警警報系統、觸覺點字及觸覺平面圖、聆聽輔助系統",
+        "公眾授泳區：訓練池 (只會在16/4-10/9即室內及戶外泳池全面開放時才設立)"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": false,
+      "heated_summary": [
+        "副池",
+        "訓練池",
+        "按摩池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start_month": 11,
+          "end_month": 4,
+          "colspan": 22,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內泳池 戶外泳池維修： (1.11.2026 - 15.4.2027)",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至10時\n（暫停開放時間：中午12時至下午1時及下午5時至6時）\n只開放室內泳池\n戶外泳池維修：\n(1.11.2026 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 7,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至10時\n（暫停開放時間：中午12時至下午1時及下午5時至6時）"
+        }
+      ],
+      "annual_maintenance": "室內泳池 : 9月11日至10月31日\n戶外泳池 : 11月1日至翌年4月15日",
+      "cleansing": {
+        "day": 3,
+        "day_text": "逢星期三",
+        "alt_day": 4,
+        "alt_day_text": "星期四",
+        "raw": "逢星期三\n(星期四 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/kennedy_town_sp.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=2",
+      "lat": 22.28575468,
+      "lng": 114.13131283
+    },
+    {
+      "id": "loc3_2",
+      "name": "中山紀念公園游泳池",
+      "name_en": "Sun Yat Sen Memorial Park Swimming Pool",
+      "district_id": "loc3",
+      "district_name": "中西區",
+      "region": "香港島",
+      "is_focus_district": false,
+      "address": "香港西營盤東邊街北16號",
+      "phone": "2540 6708, 2547 3982",
+      "facilities": [
+        "室內設施：",
+        "*^主池 (長50米 x 闊25米，水深：1.4米-1.9米)",
+        "*^訓練池 (長25米 x 闊12.5米，水深：0.9米-1.2米)",
+        "觀眾看台(1000個座位)、電子計分板、家庭更衣室",
+        "無障礙設施：方便通往池面的無阻通道、暢通易達升降台(主池及訓練池)、暢通易達洗手間及更衣室、暢通易達停車位(1個專用車位)、暢通易達升降機 (設有廣播裝置)、觸覺引路帶、視像火警警報系統、觸覺點字及觸覺平面圖，以及聆聽輔助系統"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池",
+        "訓練池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start_month": 11,
+          "end_month": 4,
+          "colspan": 22,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "*備註：在延長休池時段試行計劃下，主池於星期一至五(公眾假期除外)的休池時段為下午5時至7時",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至10時\n（暫停開放時間：中午12時至下午1時及下午5時至6時）\n*備註：在延長休池時段試行計劃下，主池於星期一至五(公眾假期除外)的休池時段為下午5時至7時"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2027-04-16",
+              "end": "2027-06-05"
+            }
+          ],
+          "note": "維修 16.4.2027 - 5.6.2027",
+          "raw_text": "維修\n16.4.2027 - 5.6.2027"
+        }
+      ],
+      "annual_maintenance": "4月16日至6月5日",
+      "cleansing": {
+        "day": 2,
+        "day_text": "逢星期二",
+        "alt_day": 5,
+        "alt_day_text": "星期五",
+        "raw": "逢星期二\n(星期五 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Sun-Yat-Sen-Memorial-Park-SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=40",
+      "lat": 22.28998144,
+      "lng": 114.14435355
+    },
+    {
+      "id": "loc1_1",
+      "name": "港島東游泳池",
+      "name_en": "Island East Swimming Pool",
+      "district_id": "loc1",
+      "district_name": "東區",
+      "region": "香港島",
+      "is_focus_district": false,
+      "address": "香港西灣河鯉景道52號",
+      "phone": "2151 4082",
+      "facilities": [
+        "室內設施:",
+        "^*訓練池 (長25米 x 闊10米，水深：0.9米-1.2米)",
+        "^戲水池 (圓形，水深：0米-0.15米)",
+        "^嬉水池 (不規則形狀，水深：0.3米-0.45米)",
+        "家庭更衣室",
+        "無障礙設施: 方便通往池面的無阻通道、暢通易達升降台(訓練池)、暢通易達洗手間及淋浴間、暢通易達停車位(2個專用停車位) 、暢通易達升降機(設有廣播裝置)、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖",
+        "公眾授泳區：訓練池 (只限星期六日及公眾假期)"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": false,
+      "heated_summary": [
+        "訓練池",
+        "戲水池",
+        "嬉水池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "21:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至9時\n（暫停開放時間： 中午12時至下午1時及下午5時至6時）"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時\n及下午5時至6時）"
+        }
+      ],
+      "annual_maintenance": "9月11日至10月31日",
+      "cleansing": {
+        "day": 3,
+        "day_text": "逢星期三",
+        "alt_day": 5,
+        "alt_day_text": "星期五",
+        "raw": "逢星期三\n(星期五 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Island%20East%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=6",
+      "lat": 22.2847541,
+      "lng": 114.2222929
+    },
+    {
+      "id": "loc1_2",
+      "name": "柴灣游泳池",
+      "name_en": "Chai Wan Swimming Pool",
+      "district_id": "loc1",
+      "district_name": "東區",
+      "region": "香港島",
+      "is_focus_district": false,
+      "address": "香港柴灣新廈街345號",
+      "phone": "2558 3538",
+      "facilities": [
+        "主池 (長50米 x 闊21米，水深：1.4米-1.9米)",
+        "副池 (長50米 x 闊21米，水深：1.1米-1.4米)",
+        "訓練池 (長25米 x 闊11米，水深：0.9米-1.2米)",
+        "*習泳池 1 (長21米 x 闊12米，水深：0.83米-1.05米)",
+        "習泳池 2 (長21米 x 闊12米，水深：0.68米-0.9米)",
+        "跳水池 (長11米 x 闊11.75米，水深：4.4米-4.6米)",
+        "嬉水池 1 (不規則形狀，水深：0.39米-0.5米)",
+        "嬉水池 2 (不規則形狀，水深：0.39米-0.45米)",
+        "嬉水池 3 (不規則形狀)",
+        "觀眾看台(800個座位)、家庭更衣室",
+        "無障礙設施: 方便通往池面的無阻通道、暢通易達升降台(習泳池)、暢通易達洗手間及淋浴間、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至10時\n（暫停開放時間： 中午12時至下午1時及下午5時至6時）"
+        }
+      ],
+      "annual_maintenance": "全泳館：11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 2,
+        "day_text": "逢星期二",
+        "alt_day": 3,
+        "alt_day_text": "星期三",
+        "raw": "逢星期二\n(星期三 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Chai%20Wan%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=7",
+      "lat": 22.26450345,
+      "lng": 114.24625267
+    },
+    {
+      "id": "loc1_3",
+      "name": "小西灣游泳池",
+      "name_en": "Siu Sai Wan Swimming Pool",
+      "district_id": "loc1",
+      "district_name": "東區",
+      "region": "香港島",
+      "is_focus_district": false,
+      "address": "香港小西灣道15號小西灣綜合大樓一樓",
+      "phone": "3427 3341",
+      "facilities": [
+        "室內設施:",
+        "*^訓練池 1 (長25米 x 闊25米，水深：1.4米)",
+        "*^訓練池 2 (長25米 x 闊10米，水深：0.9米-1.2米)",
+        "家庭更衣室(2)",
+        "無障礙設施: 方便通往池面的無阻通道、暢通易達升降台(訓練池)、",
+        "斜道(訓練池)、暢通易達洗手間及淋浴間 、暢通易達升降機(設有廣播裝置) 、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖",
+        "公眾授泳區：訓練池"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": false,
+      "heated_summary": [
+        "訓練池 1",
+        "訓練池 2"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "21:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至9時\n（暫停開放時間： 中午12時至下午1時及下午5時至6時）"
+        },
+        {
+          "months": [
+            4
+          ],
+          "start_month": 4,
+          "end_month": 4,
+          "colspan": 3,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至10時\n（暫停開放時間： 中午12時至下午1時及下午5時至6時）"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2027-04-17",
+              "end": "2027-06-06"
+            }
+          ],
+          "note": "維修 17.4.2027 - 6.6.2027",
+          "raw_text": "維修\n17.4.2027 - 6.6.2027"
+        }
+      ],
+      "annual_maintenance": "4月17日至6月6日",
+      "cleansing": {
+        "day": 4,
+        "day_text": "逢星期四",
+        "alt_day": 1,
+        "alt_day_text": "星期一",
+        "raw": "逢星期四\n(星期一 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Siu%20Sai%20Wan%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=39",
+      "lat": 22.26357455,
+      "lng": 114.24955287
+    },
+    {
+      "id": "loc4_1",
+      "name": "包玉剛游泳池",
+      "name_en": "Pao Yue Kong Swimming Pool",
+      "district_id": "loc4",
+      "district_name": "南區",
+      "region": "香港島",
+      "is_focus_district": false,
+      "address": "香港黃竹坑深灣道2號",
+      "phone": "2553 3617",
+      "facilities": [
+        "主池(長50米x闊21米，水深:1.4米 -1.9米)",
+        "副池(長50米x闊21米，水深:1.1米 -1.4米)",
+        "*訓練池(長25米x闊9米，水深:0.9米-1.2米)",
+        "習泳池1 (長18米x闊12米，水深:0.6米 -0.9米)",
+        "習泳池2 (長18米x闊12米，水深:0.8米 -1.0米)",
+        "跳水池(長11.7米x闊11米，水深:4.5米)",
+        "兒童池(不規則形狀，水深:0.3米)",
+        "戲水池(不規則形狀，水深0.3米)",
+        "觀眾看台(600個座位)、電子計分板、家庭更衣室",
+        "無障礙設施： 方便通往池面的無阻通道、暢通易達升降台(訓練池)、暢通易達洗手間及淋浴間、觸覺引路帶、視像火警警報"
+      ],
+      "has_heated": false,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "start_month": 11,
+          "end_month": 3,
+          "colspan": 20,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-03-31"
+            }
+          ],
+          "note": "維修 1.11.2026 - 31.3.2027",
+          "raw_text": "維修\n1.11.2026 - 31.3.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 8,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "18:00"
+            },
+            {
+              "label": "第三節",
+              "start": "19:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至6時\n第三節：晚上7時至10時\n(暫停開放時間：中午12時至下午1時及下午6時至7時）"
+        }
+      ],
+      "annual_maintenance": "11月1日至翌年3月31日",
+      "cleansing": {
+        "day": 2,
+        "day_text": "逢星期二",
+        "alt_day": 1,
+        "alt_day_text": "星期一",
+        "raw": "逢星期二\n(星期一 ※)\n由於公眾假期，原定 2026 年 4 月 7 日之每週大洗日將改期至 2026 年 4 月 8 日（星期三）進行。"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Pao%20Yue%20Kong%20SP.jpeg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=1",
+      "lat": 22.24575485,
+      "lng": 114.16525073
+    },
+    {
+      "id": "loc2_1",
+      "name": "灣仔游泳池 (只供團體訓練之用)",
+      "name_en": "Wan Chai Swimming Pool",
+      "district_id": "loc2",
+      "district_name": "灣仔區",
+      "region": "香港島",
+      "is_focus_district": false,
+      "address": "香港灣仔港灣道27號",
+      "phone": "2827 5240",
+      "facilities": [
+        "^主池 (長50米 x 闊25米，水深：2米)",
+        "觀眾看台(105個座位)、育嬰室",
+        "無障礙設施: 方便通往池面的無阻通道、暢通易達升降台(主池)、暢通易達洗手間、暢通易達洗手間及淋浴間、暢通易達升降機 (設有廣播裝置)、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖、聆聽輔助系統"
+      ],
+      "has_heated": true,
+      "has_indoor": false,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11
+          ],
+          "start_month": 11,
+          "end_month": 11,
+          "colspan": 4,
+          "is_closed": false,
+          "sessions": [],
+          "date_ranges": [],
+          "note": "上午7時至晚上10時",
+          "raw_text": "上午7時至晚上10時"
+        },
+        {
+          "months": [
+            12,
+            1
+          ],
+          "start_month": 12,
+          "end_month": 1,
+          "colspan": 7,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2026-12-01",
+              "end": "2027-01-20"
+            }
+          ],
+          "note": "維修 (1.12.2026 - 20.1.2027)",
+          "raw_text": "維修\n(1.12.2026 - 20.1.2027)"
+        },
+        {
+          "months": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start_month": 1,
+          "end_month": 5,
+          "colspan": 17,
+          "is_closed": false,
+          "sessions": [],
+          "date_ranges": [],
+          "note": "上午7時至晚上10時",
+          "raw_text": "上午7時至晚上10時"
+        }
+      ],
+      "annual_maintenance": "12月1日至翌年1月20日",
+      "cleansing": {
+        "day": 5,
+        "day_text": "逢星期五",
+        "alt_day": null,
+        "alt_day_text": "",
+        "raw": "逢星期五\n(上午10時至下午4時)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Wan%20Chai%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=3",
+      "lat": 22.28121414,
+      "lng": 114.17688502
+    },
+    {
+      "id": "loc2_2",
+      "name": "摩理臣山游泳池",
+      "name_en": "Morrison Hill Swimming Pool",
+      "district_id": "loc2",
+      "district_name": "灣仔區",
+      "region": "香港島",
+      "is_focus_district": false,
+      "address": "香港灣仔愛群道7號",
+      "phone": "2575 3028 / 2891 7335",
+      "facilities": [
+        "室內設施:",
+        "^*主池 (長50米 x 闊21米，水深：1.4米-1.9米)",
+        "^訓練池 (長25米 x 闊12米，水深：0.84米-1.07米)",
+        "觀眾看台(204個座位)、電子計分板、家庭更衣室",
+        "戶外設施:",
+        "習泳池 (長18米 x 闊12米，水深：0.8米-1.4米)",
+        "幼童池 (長18米 x 闊6米，水深：0.46米)",
+        "無障礙設施: 方便通往池面的無阻通道、暢通易達升降台(主池)、暢通易達洗手間、暢通易達洗手間及更衣室、暢通易達升降機、觸覺引路帶、視像火警警報、觸覺點字及觸覺平面圖",
+        "公眾授泳區：主池"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池",
+        "訓練池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start_month": 11,
+          "end_month": 4,
+          "colspan": 22,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2026-11-01",
+              "end": "2027-04-15"
+            }
+          ],
+          "note": "只開放室內主池及訓練池 (戶外習泳池及幼童池維修： 1.11.2026 - 15.4.2027)",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時\n及下午5時至6時）\n只開放室內主池及訓練池\n(戶外習泳池及幼童池維修：\n1.11.2026 - 15.4.2027)"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 3,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：\n上午6時30分至中午12時\n第二節：\n下午1時至5時\n第三節：\n晚上6時至10時\n（暫停開放時間：\n中午12時至下午1時\n及下午5時至6時）"
+        },
+        {
+          "months": [
+            5
+          ],
+          "start_month": 5,
+          "end_month": 5,
+          "colspan": 4,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [
+            {
+              "start": "2027-05-02",
+              "end": "2027-06-21"
+            }
+          ],
+          "note": "只開放戶外習泳池及幼童池 （室內主池及訓練池維修: 2.5.2027-21.6.2027）",
+          "raw_text": "第一節：上午6時30分至中午12時第二節：下午1時至5時第三節：晚上6時至10時（暫停開放時間：中午12時至下午1時及\n下午5時至6時）\n只開放戶外習泳池及幼童池\n（室內主池及訓練池維修: 2.5.2027-21.6.2027）"
+        }
+      ],
+      "annual_maintenance": "室內主池、訓練池: 5月11日至6月30日\n戶外習泳池、幼童池：11月1日至翌年4月15日",
+      "cleansing": {
+        "day": 3,
+        "day_text": "逢星期三",
+        "alt_day": 2,
+        "alt_day_text": "星期二",
+        "raw": "逢星期三\n(星期二 ※)"
+      },
+      "notices": [],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Morrison%20Hill%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=4",
+      "lat": 22.27638996,
+      "lng": 114.17900415
+    },
+    {
+      "id": "loc2_3",
+      "name": "維多利亞公園游泳池",
+      "name_en": "Victoria Park Swimming Pool",
+      "district_id": "loc2",
+      "district_name": "灣仔區",
+      "region": "香港島",
+      "is_focus_district": false,
+      "address": "香港銅鑼灣興發街一號",
+      "phone": "2570 8347",
+      "facilities": [
+        "室內設施:",
+        "^*主池 (長50米 x 闊25米，水深：1.2米-2米)",
+        "^*多用途池 (長33米 x 闊25米，水深：1.2米)",
+        "觀眾看台(2,500個座位)、電子計分板、家庭更衣室、育嬰室",
+        "無障礙設施:方便通往池面的無阻通道、流動式升降台(主池及多用途池)、",
+        "淋浴格、洗手間(設有暢通易達洗手間)、暢通易達升降機(設有廣播裝置)、觸覺引路帶、視像火警警報系統、觸覺點字及觸覺平面圖",
+        "公眾授泳區：主池"
+      ],
+      "has_heated": true,
+      "has_indoor": true,
+      "has_main_pool": true,
+      "heated_summary": [
+        "主池",
+        "多用途池"
+      ],
+      "schedule_title": "冬季開放時間表",
+      "schedule_blocks": [
+        {
+          "months": [
+            11,
+            12,
+            1,
+            2
+          ],
+          "start_month": 11,
+          "end_month": 2,
+          "colspan": 14,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至10時\n（暫停開放時間： 中午12時至下午1時及下午5時至6時）"
+        },
+        {
+          "months": [
+            2,
+            3,
+            4
+          ],
+          "start_month": 2,
+          "end_month": 4,
+          "colspan": 9,
+          "is_closed": true,
+          "sessions": [],
+          "date_ranges": [
+            {
+              "start": "2027-02-13",
+              "end": "2027-04-14"
+            }
+          ],
+          "note": "維修 13.2.2027 – 14.4.2027",
+          "raw_text": "維修\n13.2.2027 – 14.4.2027"
+        },
+        {
+          "months": [
+            4,
+            5
+          ],
+          "start_month": 4,
+          "end_month": 5,
+          "colspan": 6,
+          "is_closed": false,
+          "sessions": [
+            {
+              "label": "第一節",
+              "start": "06:30",
+              "end": "12:00"
+            },
+            {
+              "label": "第二節",
+              "start": "13:00",
+              "end": "17:00"
+            },
+            {
+              "label": "第三節",
+              "start": "18:00",
+              "end": "22:00"
+            }
+          ],
+          "date_ranges": [],
+          "note": "",
+          "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至10時\n（暫停開放時間： 中午12時至下午1時及下午5時至6時）"
+        }
+      ],
+      "annual_maintenance": "2027年2月13日至4月14日",
+      "cleansing": {
+        "day": 1,
+        "day_text": "逢星期一",
+        "alt_day": 5,
+        "alt_day_text": "星期五",
+        "raw": "逢星期一\n(星期五 ※)"
+      },
+      "notices": [
+        {
+          "period": "2026/12/14 18:00 - 2026/12/14 22:00",
+          "start_iso": "2026-12-14T18:00",
+          "end_iso": "2026-12-14T22:00",
+          "facility": "多用途池",
+          "reason": "訓練",
+          "remark": "主辦項目 : 韻律泳訓練(晚上6-8時),水球訓練(晚上8-10時)\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2026/12/16 18:00 - 2026/12/16 22:00",
+          "start_iso": "2026-12-16T18:00",
+          "end_iso": "2026-12-16T22:00",
+          "facility": "多用途池",
+          "reason": "訓練",
+          "remark": "主辦項目 : 韻律泳訓練(晚上6-8時),水球訓練(晚上8-10時)\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2026/12/17 07:30 - 2026/12/17 17:00",
+          "start_iso": "2026-12-17T07:30",
+          "end_iso": "2026-12-17T17:00",
+          "facility": "主池, 多用途池",
+          "reason": "學校水運會",
+          "remark": "主辦機構 : 金文泰中學"
+        },
+        {
+          "period": "2026/12/18 07:30 - 2026/12/18 17:00",
+          "start_iso": "2026-12-18T07:30",
+          "end_iso": "2026-12-18T17:00",
+          "facility": "主池, 多用途池",
+          "reason": "學校水運會",
+          "remark": "主辦機構 : 筲箕灣官立中學"
+        },
+        {
+          "period": "2026/12/19 11:00 - 2026/12/19 22:00",
+          "start_iso": "2026-12-19T11:00",
+          "end_iso": "2026-12-19T22:00",
+          "facility": "主池, 多用途池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 短途游泳比賽\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2026/12/20 06:30 - 2026/12/20 22:00",
+          "start_iso": "2026-12-20T06:30",
+          "end_iso": "2026-12-20T22:00",
+          "facility": "主池, 多用途池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 短途游泳比賽\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2026/12/21 18:00 - 2026/12/21 22:00",
+          "start_iso": "2026-12-21T18:00",
+          "end_iso": "2026-12-21T22:00",
+          "facility": "多用途池",
+          "reason": "訓練",
+          "remark": "主辦項目 : 韻律泳訓練(晚上6-8時),水球訓練(晚上8-10時)\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2026/12/23 18:00 - 2026/12/23 22:00",
+          "start_iso": "2026-12-23T18:00",
+          "end_iso": "2026-12-23T22:00",
+          "facility": "多用途池",
+          "reason": "訓練",
+          "remark": "主辦項目 : 韻律泳訓練(晚上6-8時),水球訓練(晚上8-10時)\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2026/12/28 20:00 - 2026/12/28 22:00",
+          "start_iso": "2026-12-28T20:00",
+          "end_iso": "2026-12-28T22:00",
+          "facility": "多用途池",
+          "reason": "訓練",
+          "remark": "主辦項目 : 水球訓練(晚上8-10時)\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2026/12/30 18:00 - 2026/12/30 22:00",
+          "start_iso": "2026-12-30T18:00",
+          "end_iso": "2026-12-30T22:00",
+          "facility": "多用途池",
+          "reason": "訓練",
+          "remark": "主辦項目 : 韻律泳訓練(晚上6-8時),水球訓練(晚上8-10時)\n主辦機構 : 中國香港游泳總會"
+        }
+      ],
+      "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Victoria%20Park%20SP.jpg",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=5",
+      "lat": 22.28333576,
+      "lng": 114.19047571
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0077cc" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)" />
+  <title>香港公眾泳池即時狀況｜康文署泳池開放查詢</title>
+  <meta name="description" content="即時查詢香港康文署公眾游泳池開放狀態、清場倒數、暖水池、每週大清潔日及暫停開放通告，重點支援北區、大埔、沙田、深水埗及油尖旺。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 16c1.5 1 3 1 4.5 0s3-1 4.5 0 3 1 4.5 0 3-1 4.5 0" />
+              <path d="M2 20c1.5 1 3 1 4.5 0s3-1 4.5 0 3 1 4.5 0 3-1 4.5 0" />
+              <circle cx="15" cy="7" r="2.2" />
+              <path d="M6 12l4-3 3 2 4-1" />
+            </svg>
+          </div>
+          <div>
+            <h1>香港公眾泳池即時狀況</h1>
+            <p class="subtitle" id="liveClockLine">正在載入香港時間…</p>
+          </div>
+        </div>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="切換深色或淺色模式" title="切換深／淺色模式">
+          <span id="themeIcon">◐</span>
+        </button>
+      </div>
+
+      <!-- Summary Strip -->
+      <div class="summary-strip" id="summaryStrip">
+        <div class="season-pill" id="seasonBadge">季節排序載入中</div>
+        <div class="open-summary" id="openSummary">—</div>
+      </div>
+
+      <!-- Date Preview Bar -->
+      <div class="date-bar-wrap">
+        <div class="date-pills" id="datePills" role="tablist" aria-label="選擇查詢日期"></div>
+        <label class="date-picker-btn" title="選擇指定日期">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          <input type="date" id="customDateInput" aria-label="自訂查詢日期" />
+        </label>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="app-main" id="appMain">
+      <div class="loading-state" id="loadingState">
+        <div class="spinner"></div>
+        <p>正在載入康文署泳池資料…</p>
+      </div>
+
+      <!-- Global LCSD Notice Banner (if any active notices in focus districts on selected date) -->
+      <section class="global-notice-section hidden" id="globalNoticeSection" aria-label="重點通告"></section>
+
+      <!-- Favorites Section -->
+      <section class="pool-section hidden" id="favoritesSection" aria-label="我的收藏">
+        <div class="section-header">
+          <h2>⭐ 我的收藏</h2>
+          <span class="section-meta" id="favoritesCount"></span>
+        </div>
+        <div class="cards-grid" id="favoritesGrid"></div>
+      </section>
+
+      <!-- Focus 5 Districts Section -->
+      <section class="pool-section hidden" id="focusSection" aria-label="我的常用 5 區">
+        <div class="section-header">
+          <h2>我的常用 5 區</h2>
+          <span class="section-meta" id="focusMeta"></span>
+        </div>
+        <div id="focusDistrictsContainer"></div>
+      </section>
+
+      <!-- Other 13 Districts Section (Collapsible) -->
+      <section class="pool-section hidden" id="otherSection" aria-label="其他地區">
+        <button class="other-toggle" id="otherToggle" type="button" aria-expanded="false">
+          <div class="other-toggle-left">
+            <h2>其他地區（全港其餘 13 區）</h2>
+            <span class="section-meta" id="otherMeta">點擊展開查看</span>
+          </div>
+          <span class="chevron" id="otherChevron" aria-hidden="true">▾</span>
+        </button>
+        <div class="other-content hidden" id="otherContent">
+          <div class="region-tabs" id="regionTabs" role="tablist"></div>
+          <div id="otherDistrictsContainer"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p id="dataUpdatedLine">資料來源：康樂及文化事務署（LCSD）</p>
+      <p class="footer-note">
+        每週大清潔時間一般為上午 10:00 至第二節結束（第三節重開）；如遇公眾假期將順延至同週另一日。突發天氣或泳池臨時關閉請以
+        <a href="https://www.lcsd.gov.hk/tc/beach/swim-intro/swimlocation.html" target="_blank" rel="noopener noreferrer">康文署官網</a>
+        公佈為準。
+      </p>
+    </footer>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
