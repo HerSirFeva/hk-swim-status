@@ -398,39 +398,163 @@ html, body {
   to { transform: rotate(360deg); }
 }
 
-/* Global Notice Banner */
-.global-notice-section {
-  margin-bottom: 18px;
+/* Live Weather, Emergency Closure & Venue Booking Alert Hub */
+.alert-hub-section {
+  margin-bottom: 20px;
 }
 
-.notice-banner {
-  background: var(--notice-bg);
-  border: 1px solid var(--notice-border);
+.alert-hub {
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 12px 14px;
-  color: var(--notice-text);
-  font-size: 0.84rem;
+  padding: 13px 14px;
+  box-shadow: var(--shadow-sm);
 }
 
-.notice-banner-title {
+.alert-hub.has-severe-weather {
+  border-color: var(--maint);
+  box-shadow: 0 0 0 1px var(--maint-soft), var(--shadow-md);
+}
+
+.alert-hub-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.alert-hub-title {
+  margin: 0;
+  font-size: 0.92rem;
   font-weight: 700;
-  margin-bottom: 6px;
   display: flex;
   align-items: center;
   gap: 6px;
 }
 
-.notice-banner-list {
+.alert-refresh-btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--text-secondary);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.alert-refresh-btn:hover {
+  border-color: var(--brand);
+  color: var(--brand-text);
+}
+
+.weather-status-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.weather-pill {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 11px;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.weather-pill.ok {
+  background: var(--open-soft);
+  color: var(--open-text);
+}
+
+.weather-pill.warn {
+  background: var(--notice-bg);
+  border: 1px solid var(--notice-border);
+  color: var(--notice-text);
+}
+
+.weather-pill.danger {
+  background: var(--maint-soft);
+  border: 1px solid rgba(220, 38, 38, 0.35);
+  color: var(--maint-text);
+}
+
+.weather-pill.info {
+  background: var(--brand-soft);
+  color: var(--brand-text);
+}
+
+.closure-block {
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 9px 11px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.closure-block.has-today {
+  background: var(--notice-bg);
+  border-color: var(--notice-border);
+  color: var(--notice-text);
+}
+
+.closure-subhead {
+  font-weight: 700;
+  margin-bottom: 5px;
+  font-size: 0.79rem;
+}
+
+.closure-list {
   margin: 0;
-  padding-left: 18px;
+  padding-left: 17px;
 }
 
-.notice-banner-list li {
+.closure-list li {
   margin-bottom: 4px;
+  line-height: 1.4;
 }
 
-.notice-banner-list li:last-child {
+.closure-list li:last-child {
   margin-bottom: 0;
+}
+
+.alert-hub-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 9px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.alert-hub-links-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.alert-hub-links a {
+  color: var(--brand-text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.alert-hub-links a:hover {
+  text-decoration: underline;
 }
 
 /* Sections */

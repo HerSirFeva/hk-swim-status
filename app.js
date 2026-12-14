@@ -15,6 +15,8 @@ const WEEKDAY_NAMES = ["日", "一", "二", "三", "四", "五", "六"];
 const FOCUS_ORDER_WINTER = ["loc15", "loc16", "loc10", "loc6", "loc5"];
 const FOCUS_ORDER_SUMMER = ["loc16", "loc15", "loc10", "loc6", "loc5"];
 
+const HKO_WARN_URL = "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc";
+
 const state = {
   data: null,
   selectedDateIso: null, // YYYY-MM-DD (HKT)
@@ -24,6 +26,9 @@ const state = {
   otherExpanded: false,
   selectedOtherRegion: "新界",
   themeMode: "auto",     // auto | light | dark
+  weatherWarnings: null, // object from HKO warnsum API
+  weatherCheckedAt: null,
+  weatherError: false,
 };
 
 /* ---------- Hong Kong Time Helpers ---------- */
@@ -393,6 +398,258 @@ function cycleTheme() {
   applyTheme();
 }
 
+/* ---------- Live HKO Weather Warnings & Notice Grouping ---------- */
+
+async function fetchWeatherWarnings() {
+  try {
+    const resp = await fetch(HKO_WARN_URL, { cache: "no-cache" });
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    const json = await resp.json();
+    state.weatherWarnings = json && typeof json === "object" ? json : {};
+    state.weatherCheckedAt = getHKNowParts().timeStr;
+    state.weatherError = false;
+  } catch (_) {
+    state.weatherError = true;
+  }
+  if (state.data) renderAll();
+}
+
+function getWeatherAlertItems() {
+  if (state.weatherError) {
+    return {
+      severe: false,
+      items: [
+        {
+          level: "info",
+          icon: "ℹ️",
+          text: "暫時未能連線至香港天文台即時警告，請點擊下方連結查看最新天氣。",
+        },
+      ],
+    };
+  }
+  if (state.weatherWarnings === null) {
+    return {
+      severe: false,
+      items: [{ level: "info", icon: "⏳", text: "正在檢查香港天文台即時天氣警告…" }],
+    };
+  }
+
+  const w = state.weatherWarnings;
+  const items = [];
+  let severe = false;
+
+  // 雷暴警告
+  if (w.WTS) {
+    severe = true;
+    items.push({
+      level: "danger",
+      icon: "⛈️",
+      text: `<strong>雷暴警告生效中</strong>：戶外泳池會暫停開放（室內泳池一般照常開放），出發前請留意最新廣播。`,
+    });
+  }
+
+  // 熱帶氣旋警告
+  if (w.WTCSGNL) {
+    const name = w.WTCSGNL.type || w.WTCSGNL.name || "熱帶氣旋警告信號";
+    const isHigh = /八|九|十|8|9|10/.test(name);
+    severe = severe || isHigh;
+    items.push({
+      level: isHigh ? "danger" : "warn",
+      icon: "🌀",
+      text: isHigh
+        ? `<strong>${escapeHtml(name)}生效中</strong>：所有公眾游泳池暫停開放。`
+        : `<strong>${escapeHtml(name)}生效中</strong>：戶外泳池或因天氣轉壞隨時暫停開放。`,
+    });
+  }
+
+  // 暴雨警告
+  if (w.WRAIN) {
+    const name = w.WRAIN.type || w.WRAIN.name || "暴雨警告信號";
+    const isRedBlack = /紅|黑/.test(name);
+    severe = severe || isRedBlack;
+    items.push({
+      level: isRedBlack ? "danger" : "warn",
+      icon: "🌧️",
+      text: isRedBlack
+        ? `<strong>${escapeHtml(name)}生效中</strong>：公眾游泳池有機會暫停開放，出發前請致電確認。`
+        : `<strong>${escapeHtml(name)}生效中</strong>：請留意天氣變化及雷暴警告。`,
+    });
+  }
+
+  // 寒冷 / 酷熱提示
+  if (w.WCOLD) {
+    items.push({
+      level: "info",
+      icon: "🥶",
+      text: `<strong>寒冷天氣警告生效中</strong>：建議優先選擇設有暖水設施或室內泳池。`,
+    });
+  }
+  if (w.WHOT) {
+    items.push({
+      level: "info",
+      icon: "🥵",
+      text: `<strong>酷熱天氣警告生效中</strong>：戶外游泳請注意防曬及補充水分。`,
+    });
+  }
+
+  if (items.length === 0) {
+    items.push({
+      level: "ok",
+      icon: "✅",
+      text: `天文台現時無雷暴、暴雨或風球警告（即時）`,
+    });
+  }
+
+  return { severe, items };
+}
+
+function collectFocusNoticesGrouped(focusPools, baseDateIso) {
+  const endWindowIso = addDaysIso(baseDateIso, 7);
+  const todayRaw = [];
+  const upcomingRaw = [];
+
+  for (const p of focusPools) {
+    for (const n of p.notices || []) {
+      if (!n.start_iso || !n.end_iso) continue;
+      const sDate = n.start_iso.slice(0, 10);
+      const eDate = n.end_iso.slice(0, 10);
+      if (baseDateIso >= sDate && baseDateIso <= eDate) {
+        todayRaw.push({ pool: p, notice: n, sDate, eDate });
+      } else if (sDate > baseDateIso && sDate <= endWindowIso) {
+        upcomingRaw.push({ pool: p, notice: n, sDate, eDate });
+      }
+    }
+  }
+
+  // Group multi-day identical notices (e.g. 5-day competition at same pool & facility)
+  function groupList(list) {
+    const map = new Map();
+    for (const item of list) {
+      const key = `${item.pool.id}|${item.notice.facility}|${item.notice.reason}|${item.notice.remark || ""}`;
+      if (!map.has(key)) {
+        map.set(key, {
+          poolName: item.pool.name,
+          district: item.pool.district_name,
+          facility: item.notice.facility,
+          reason: item.notice.reason,
+          startDate: item.sDate,
+          endDate: item.eDate,
+          startTime: item.notice.start_iso.slice(11, 16),
+          endTime: item.notice.end_iso.slice(11, 16),
+          count: 1,
+        });
+      } else {
+        const g = map.get(key);
+        if (item.sDate < g.startDate) g.startDate = item.sDate;
+        if (item.eDate > g.endDate) g.endDate = item.eDate;
+        g.count += 1;
+      }
+    }
+    return [...map.values()].sort((a, b) => a.startDate.localeCompare(b.startDate));
+  }
+
+  return {
+    today: groupList(todayRaw),
+    upcoming: groupList(upcomingRaw),
+  };
+}
+
+function formatShortDate(iso) {
+  const info = parseIsoDate(iso);
+  return `${info.month}/${info.day}`;
+}
+
+function renderAlertHub(focusPools, selectedDateIso) {
+  const hubSection = document.getElementById("alertHubSection");
+  const weather = getWeatherAlertItems();
+  const grouped = collectFocusNoticesGrouped(focusPools, selectedDateIso);
+
+  const weatherHtml = weather.items
+    .map(
+      (it) => `
+      <div class="weather-pill ${it.level}">
+        <span aria-hidden="true">${it.icon}</span>
+        <div>${it.text}</div>
+      </div>
+    `
+    )
+    .join("");
+
+  let closureHtml = "";
+  const formatNoticeLine = (g) => {
+    const dateRange =
+      g.startDate === g.endDate
+        ? formatShortDate(g.startDate)
+        : `${formatShortDate(g.startDate)}–${formatShortDate(g.endDate)}`;
+    return `
+      <li>
+        <strong>${escapeHtml(g.poolName)}</strong>（${escapeHtml(g.district)}）·
+        ${escapeHtml(dateRange)} ${escapeHtml(g.startTime)}–${escapeHtml(g.endTime)}：
+        ${escapeHtml(g.facility)}（${escapeHtml(g.reason)}）
+      </li>
+    `;
+  };
+
+  if (grouped.today.length > 0) {
+    closureHtml = `
+      <div class="closure-block has-today">
+        <div class="closure-subhead">📣 當日場地租借／局部暫停開放（常用 5 區）</div>
+        <ul class="closure-list">${grouped.today.map(formatNoticeLine).join("")}</ul>
+        ${
+          grouped.upcoming.length > 0
+            ? `<div class="closure-subhead" style="margin-top:8px;">🗓️ 未來 7 日預告</div>
+               <ul class="closure-list">${grouped.upcoming.slice(0, 4).map(formatNoticeLine).join("")}</ul>`
+            : ""
+        }
+      </div>
+    `;
+  } else if (grouped.upcoming.length > 0) {
+    closureHtml = `
+      <div class="closure-block">
+        <div class="closure-subhead">🗓️ 常用 5 區當日無場地租借封池｜未來 7 日預告：</div>
+        <ul class="closure-list">${grouped.upcoming.slice(0, 4).map(formatNoticeLine).join("")}</ul>
+      </div>
+    `;
+  } else {
+    closureHtml = `
+      <div class="closure-block">
+        ✅ 常用 5 區當日及未來 7 日暫無場地租借、比賽或局部暫停開放公告。
+      </div>
+    `;
+  }
+
+  const checkedTxt = state.weatherCheckedAt ? `天氣更新：${state.weatherCheckedAt}` : "";
+
+  hubSection.classList.remove("hidden");
+  hubSection.innerHTML = `
+    <div class="alert-hub ${weather.severe ? "has-severe-weather" : ""}">
+      <div class="alert-hub-header">
+        <h2 class="alert-hub-title">⚡ 突發天氣及臨時關閉／場地租借</h2>
+        <button class="alert-refresh-btn" id="refreshWeatherBtn" type="button" title="即時重新檢查天文台警告">
+          🔄 更新天氣
+        </button>
+      </div>
+      <div class="weather-status-row">${weatherHtml}</div>
+      ${closureHtml}
+      <div class="alert-hub-links">
+        <div class="alert-hub-links-group">
+          <a href="https://www.lcsd.gov.hk/tc/beach/arrangements_under_thunderstorm_warning.html" target="_blank" rel="noopener noreferrer">雷暴開放安排 ↗</a>
+          <a href="https://www.lcsd.gov.hk/tc/news.html" target="_blank" rel="noopener noreferrer">康文署最新新聞公報 ↗</a>
+        </div>
+        <span>${escapeHtml(checkedTxt)}</span>
+      </div>
+    </div>
+  `;
+
+  const refreshBtn = document.getElementById("refreshWeatherBtn");
+  if (refreshBtn) {
+    refreshBtn.addEventListener("click", () => {
+      refreshBtn.textContent = "更新中…";
+      fetchWeatherWarnings();
+    });
+  }
+}
+
 /* ---------- Rendering ---------- */
 
 function renderDatePills() {
@@ -709,38 +966,8 @@ function renderAll() {
     ? `常用 5 區現正開放 ${focusOpenCount} / ${focusPools.length} 個泳池`
     : `常用 5 區預計開放 ${focusOpenCount} / ${focusPools.length} 個泳池`;
 
-  // Global notice banner for focus districts on selected date
-  const focusNotices = [];
-  for (const p of focusPools) {
-    const st = statusMap.get(p.id);
-    for (const n of st.activeNotices) {
-      focusNotices.push({ poolName: p.name, district: p.district_name, notice: n });
-    }
-  }
-  const noticeSection = document.getElementById("globalNoticeSection");
-  if (focusNotices.length > 0) {
-    noticeSection.classList.remove("hidden");
-    noticeSection.innerHTML = `
-      <div class="notice-banner">
-        <div class="notice-banner-title">⚠️ 康文署當日重點通告（常用 5 區）</div>
-        <ul class="notice-banner-list">
-          ${focusNotices
-            .map(
-              (item) => `
-              <li>
-                <strong>${escapeHtml(item.poolName)}</strong>（${escapeHtml(item.district)}）：
-                ${escapeHtml(item.notice.facility)} — ${escapeHtml(item.notice.reason)}（${escapeHtml(item.notice.period)}）
-              </li>
-            `
-            )
-            .join("")}
-        </ul>
-      </div>
-    `;
-  } else {
-    noticeSection.classList.add("hidden");
-    noticeSection.innerHTML = "";
-  }
+  // Live Weather + Emergency Closure / Venue Booking Hub (directly above Focus 5 Districts)
+  renderAlertHub(focusPools, state.selectedDateIso);
 
   // Favorites section
   const favPools = state.data.pools.filter((p) => state.favorites.has(p.id));
@@ -883,6 +1110,7 @@ async function init() {
 
     document.getElementById("loadingState").classList.add("hidden");
     renderAll();
+    fetchWeatherWarnings();
 
     // Refresh live countdown every 30 seconds
     setInterval(() => {
@@ -890,6 +1118,9 @@ async function init() {
         renderAll();
       }
     }, 30000);
+
+    // Refresh live HKO weather warnings every 5 minutes
+    setInterval(fetchWeatherWarnings, 5 * 60 * 1000);
   } catch (err) {
     document.getElementById("loadingState").innerHTML = `
       <p>載入泳池資料失敗（${escapeHtml(err.message)}），請稍後重試。</p>
