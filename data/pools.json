@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T13:41:15.778327+08:00",
-  "updated_at_display": "2026-12-14 13:41 HKT",
+  "updated_at": "2026-12-15T08:48:11.834340+08:00",
+  "updated_at_display": "2026-12-15 08:48 HKT",
   "source": "https://www.lcsd.gov.hk/tc/beach/swim-intro/swimlocation.html",
   "districts": [
     {
@@ -5915,14 +5915,6 @@
         "raw": "逢星期一\n(星期五 ※)"
       },
       "notices": [
-        {
-          "period": "2026/12/14 18:00 - 2026/12/14 22:00",
-          "start_iso": "2026-12-14T18:00",
-          "end_iso": "2026-12-14T22:00",
-          "facility": "多用途池",
-          "reason": "訓練",
-          "remark": "主辦項目 : 韻律泳訓練(晚上6-8時),水球訓練(晚上8-10時)\n主辦機構 : 中國香港游泳總會"
-        },
         {
           "period": "2026/12/16 18:00 - 2026/12/16 22:00",
           "start_iso": "2026-12-16T18:00",
