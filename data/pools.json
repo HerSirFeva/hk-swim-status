@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T14:17:55.037482+08:00",
-  "updated_at_display": "2026-12-18 14:17 HKT",
+  "updated_at": "2026-12-18T21:40:31.189408+08:00",
+  "updated_at_display": "2026-12-18 21:40 HKT",
   "source": "https://www.lcsd.gov.hk/tc/beach/swim-intro/swimlocation.html",
   "districts": [
     {
@@ -5891,14 +5891,6 @@
         "raw": "逢星期一\n(星期五 ※)"
       },
       "notices": [
-        {
-          "period": "2026/12/18 07:30 - 2026/12/18 17:00",
-          "start_iso": "2026-12-18T07:30",
-          "end_iso": "2026-12-18T17:00",
-          "facility": "主池, 多用途池",
-          "reason": "學校水運會",
-          "remark": "主辦機構 : 筲箕灣官立中學"
-        },
         {
           "period": "2026/12/19 11:00 - 2026/12/19 22:00",
           "start_iso": "2026-12-19T11:00",
