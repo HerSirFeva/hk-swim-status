@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T08:15:04.623581+08:00",
-  "updated_at_display": "2026-12-18 08:15 HKT",
+  "updated_at": "2026-12-18T14:17:55.037482+08:00",
+  "updated_at_display": "2026-12-18 14:17 HKT",
   "source": "https://www.lcsd.gov.hk/tc/beach/swim-intro/swimlocation.html",
   "districts": [
     {
@@ -4456,14 +4456,6 @@
         "raw": "逢星期三\n(星期五 ※)"
       },
       "notices": [
-        {
-          "period": "2026/12/18 07:30 - 2026/12/18 14:00",
-          "start_iso": "2026-12-18T07:30",
-          "end_iso": "2026-12-18T14:00",
-          "facility": "主池",
-          "reason": "學校水運會",
-          "remark": "主辦項目 : 學校水運會\n主辦機構 : 啟思小學"
-        },
         {
           "period": "2026/12/28 07:30 - 2026/12/28 16:00",
           "start_iso": "2026-12-28T07:30",
