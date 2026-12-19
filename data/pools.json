@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T09:55:25.328452+08:00",
-  "updated_at_display": "2026-12-19 09:55 HKT",
+  "updated_at": "2026-12-19T15:31:01.684984+08:00",
+  "updated_at_display": "2026-12-19 15:31 HKT",
   "source": "https://www.lcsd.gov.hk/tc/beach/swim-intro/swimlocation.html",
   "districts": [
     {
@@ -1497,7 +1497,16 @@
         "alt_day_text": "星期二",
         "raw": "逢星期一\n(星期二 ※)"
       },
-      "notices": [],
+      "notices": [
+        {
+          "period": "2026/12/19 14:15 - 2026/12/19 17:45",
+          "start_iso": "2026-12-19T14:15",
+          "end_iso": "2026-12-19T17:45",
+          "facility": "主池",
+          "reason": "池水受污染",
+          "remark": "發現物體 :\n嘔吐物"
+        }
+      ],
       "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Tseung%20Kwan%20O%20SP.jpg",
       "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=35",
       "lat": 22.31795552,
