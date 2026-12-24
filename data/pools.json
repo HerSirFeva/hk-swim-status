@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T16:23:42.381715+08:00",
-  "updated_at_display": "2026-12-24 16:23 HKT",
+  "updated_at": "2026-12-25T00:11:34.251502+08:00",
+  "updated_at_display": "2026-12-25 00:11 HKT",
   "source": "https://www.lcsd.gov.hk/tc/beach/swim-intro/swimlocation.html",
   "districts": [
     {
@@ -5084,16 +5084,7 @@
         "alt_day_text": "星期五",
         "raw": "逢星期二\n(星期五 ※)"
       },
-      "notices": [
-        {
-          "period": "2026/12/24 14:15 - 2026/12/24 22:00",
-          "start_iso": "2026-12-24T14:15",
-          "end_iso": "2026-12-24T22:00",
-          "facility": "主池",
-          "reason": "救生員不足",
-          "remark": "不適用"
-        }
-      ],
+      "notices": [],
       "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Sun-Yat-Sen-Memorial-Park-SP.jpg",
       "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=40",
       "lat": 22.28998144,
