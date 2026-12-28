@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T09:57:34.723095+08:00",
-  "updated_at_display": "2026-12-28 09:57 HKT",
+  "updated_at": "2026-12-28T17:26:22.204449+08:00",
+  "updated_at_display": "2026-12-28 17:26 HKT",
   "source": "https://www.lcsd.gov.hk/tc/beach/swim-intro/swimlocation.html",
   "districts": [
     {
@@ -4172,6 +4172,22 @@
           "facility": "主池",
           "reason": "游泳比賽",
           "remark": "主辦項目 : 水運會\n主辦機構 : 中國香港游泳總會"
+        },
+        {
+          "period": "2027/10/10 07:30 - 2027/10/10 21:00",
+          "start_iso": "2027-10-10T07:30",
+          "end_iso": "2027-10-10T21:00",
+          "facility": "主池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 康樂及文化事務署\n備註 : 九龍城區分齡游泳比賽"
+        },
+        {
+          "period": "2027/10/10 07:30 - 2027/10/10 21:00",
+          "start_iso": "2027-10-10T07:30",
+          "end_iso": "2027-10-10T21:00",
+          "facility": "主池",
+          "reason": "游泳比賽",
+          "remark": "主辦項目 : 水運會\n主辦機構 : 康樂及文化事務署\n備註 : 九龍城區分齡游泳比賽"
         }
       ],
       "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/Kowloon%20Tsai%20SP.JPG",
@@ -4431,16 +4447,7 @@
         "alt_day_text": "星期五",
         "raw": "逢星期三\n(星期五 ※)"
       },
-      "notices": [
-        {
-          "period": "2026/12/28 07:30 - 2026/12/28 16:00",
-          "start_iso": "2026-12-28T07:30",
-          "end_iso": "2026-12-28T16:00",
-          "facility": "主池",
-          "reason": "游泳比賽",
-          "remark": "主辦項目 : 游泳比賽\n主辦機構 : 香港游泳協會慈善有限公司"
-        }
-      ],
+      "notices": [],
       "photo_url": "https://www.lcsd.gov.hk/en/beach/common/graphics/SP/small/kwun_tong_sp.jpg",
       "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/Swimming.do?swpId=18",
       "lat": 22.31079517,
@@ -4982,7 +4989,7 @@
           "raw_text": "第一節：上午6時30分至中午12時\n第二節：下午1時至5時\n第三節：晚上6時至10時\n（暫停開放時間：中午12時至下午1時及下午5時至6時）"
         }
       ],
-      "annual_maintenance": "室內泳池 : 9月11日至10月31日\n戶外泳池 : 11月1日至翌年4月15日\n*緊急告示*\n由於須進行緊急維修，本池的暖水供應將會受影響。不便之處，敬請見諒。",
+      "annual_maintenance": "室內泳池 : 9月11日至10月31日\n戶外泳池 : 11月1日至翌年4月15日",
       "cleansing": {
         "day": 3,
         "day_text": "逢星期三",
