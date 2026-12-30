@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T09:13:46.952127+08:00",
-  "updated_at_display": "2026-12-30 09:13 HKT",
+  "updated_at": "2026-12-30T17:02:05.348361+08:00",
+  "updated_at_display": "2026-12-30 17:02 HKT",
   "source": "https://www.lcsd.gov.hk/tc/beach/swim-intro/swimlocation.html",
   "districts": [
     {
@@ -5874,6 +5874,14 @@
         "raw": "逢星期一\n(星期五 ※)"
       },
       "notices": [
+        {
+          "period": "2026/12/30 14:15 - 2026/12/30 18:15",
+          "start_iso": "2026-12-30T14:15",
+          "end_iso": "2026-12-30T18:15",
+          "facility": "主池",
+          "reason": "池水受污染",
+          "remark": "發現物體 :\n其他 (異物)"
+        },
         {
           "period": "2026/12/30 18:00 - 2026/12/30 22:00",
           "start_iso": "2026-12-30T18:00",
